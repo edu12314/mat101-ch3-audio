@@ -1,0 +1,2220 @@
+{
+ "title": "MAT 101 · Chapter 3 — Limits and continuity",
+ "language": "ar-EG (mathematical terms in English)",
+ "voice": "Leda",
+ "created": "2026-12-25",
+ "steps": [
+  {
+   "index": 1,
+   "scene": "s01",
+   "scene_title": "§3.1 · What a limit is",
+   "section": "§3.1 · What a limit is",
+   "step_in_scene": 1,
+   "chip": "Chapter 3 · opening",
+   "line": "أهلاً بيك في Chapter Three. الفصل ده عن الـ limits، وبعده الـ continuity. وده أهم فصل في الكورس كله، لأن الـ derivative اللي جاي بعد كده مبني عليه حرف بحرف.",
+   "audio": "audio/step-001.wav",
+   "scene_audio": "audio/s01.mp3",
+   "duration_sec": 12.44,
+   "screen_katex": "\\text{Chapter 3}\\quad\\cdot\\quad\\text{Limits and continuity}",
+   "animation": "Chapter card fades up on the empty board, the words Limits and continuity settling under the number 3.",
+   "visible_blocks": [
+    "card"
+   ],
+   "start_sec": 0.0
+  },
+  {
+   "index": 2,
+   "scene": "s01",
+   "scene_title": "§3.1 · What a limit is",
+   "section": "§3.1 · What a limit is",
+   "step_in_scene": 2,
+   "chip": "the idea",
+   "line": "وقبل أي رموز، الفكرة في جملة واحدة: الـ limit مش سؤال عن قيمة الدالة عند النقطة، ده سؤال عن القيمة اللي الدالة بتقرّب لها وهي جاية من حواليها.",
+   "audio": "audio/step-002.wav",
+   "scene_audio": "audio/s01.mp3",
+   "duration_sec": 12.28,
+   "screen_katex": "\\lim_{x\\to a}f(x)=L",
+   "animation": "Card clears; the limit notation writes itself, the arrow under x → a drawing last.",
+   "visible_blocks": [
+    "idea"
+   ],
+   "start_sec": 12.44
+  },
+  {
+   "index": 3,
+   "scene": "s01",
+   "scene_title": "§3.1 · What a limit is",
+   "section": "§3.1 · What a limit is",
+   "step_in_scene": 3,
+   "chip": "f(x) = 2x − 1",
+   "line": "مثال صغير: f of x يساوي two x minus one. وأنا عايز أعرف الدالة بتعمل إيه لما x يقرّب من two، من غير ما أوصل لـ two بالظبط.",
+   "audio": "audio/step-003.wav",
+   "scene_audio": "audio/s01.mp3",
+   "duration_sec": 11.68,
+   "screen_katex": "f(x)=2x-1",
+   "animation": "The rule f(x) = 2x − 1 lands, and the line begins to draw from the left edge of the frame.",
+   "visible_blocks": [
+    "idea",
+    "fn"
+   ],
+   "start_sec": 24.72
+  },
+  {
+   "index": 4,
+   "scene": "s01",
+   "scene_title": "§3.1 · What a limit is",
+   "section": "§3.1 · What a limit is",
+   "step_in_scene": 4,
+   "chip": "from the left",
+   "line": "أجرّب من الشمال: 1.9 يدينا 2.8، و 1.99 يدينا 2.98، و 1.999 يدينا 2.998. كل ما x يقرّب من two، f بتقرّب من three.",
+   "audio": "audio/step-004.wav",
+   "scene_audio": "audio/s01.mp3",
+   "duration_sec": 24.64,
+   "screen_katex": "\\begin{array}{c|ccccc} x & 1.9 & 1.99 & 1.999 & 2.01 & 2.1\\\\ \\hline f(x) & 2.8 & 2.98 & 2.998 & 3.02 & 3.2 \\end{array}",
+   "animation": "The table writes itself row by row, x first and then f(x), each column appearing as the value is read.",
+   "visible_blocks": [
+    "fn",
+    "tbl"
+   ],
+   "start_sec": 36.4
+  },
+  {
+   "index": 5,
+   "scene": "s01",
+   "scene_title": "§3.1 · What a limit is",
+   "section": "§3.1 · What a limit is",
+   "step_in_scene": 5,
+   "chip": "from the right",
+   "line": "وأجرّب من اليمين: 2.01 يدينا 3.02، و 2.1 يدينا 3.2. برضه بتقرّب من three. يعني الناحيتين بيتفقوا على نفس الرقم.",
+   "audio": "audio/step-005.wav",
+   "scene_audio": "audio/s01.mp3",
+   "duration_sec": 14.76,
+   "screen_katex": "f(x)=2x-1",
+   "animation": "The right-hand columns land in a second colour so the two sides are seen converging on the same number.",
+   "visible_blocks": [
+    "fn",
+    "tbl"
+   ],
+   "start_sec": 61.04
+  },
+  {
+   "index": 6,
+   "scene": "s01",
+   "scene_title": "§3.1 · What a limit is",
+   "section": "§3.1 · What a limit is",
+   "step_in_scene": 6,
+   "chip": "the graph",
+   "line": "وعلى الرسم، النقط بتمشي على الخط ناحية النقطة two comma three، من الشمال ومن اليمين، والخط نفسه مش بيهتم إذا كانت النقطة دي مليانة ولا فاضية.",
+   "audio": "audio/step-006.wav",
+   "scene_audio": "audio/s01.mp3",
+   "duration_sec": 13.24,
+   "screen_katex": "y=2x-1,\\quad x\\to 2",
+   "animation": "The table clears; the line redraws, a dot lands at (2,3) with its dashed guide, and the arrow heads move in from both ends of the line.",
+   "visible_blocks": [
+    "gr"
+   ],
+   "start_sec": 75.8
+  },
+  {
+   "index": 7,
+   "scene": "s01",
+   "scene_title": "§3.1 · What a limit is",
+   "section": "§3.1 · What a limit is",
+   "step_in_scene": 7,
+   "chip": "lim = 3",
+   "line": "فبنكتب: الـ limit لما x تقرّب من two لـ two x minus one يساوي three. وخد بالك من الحاجة اللي بتغلّط الناس: x تقرّب من two مش معناها إن x يساوي two.",
+   "audio": "audio/step-007.wav",
+   "scene_audio": "audio/s01.mp3",
+   "duration_sec": 13.6,
+   "screen_katex": "x\\to 2\\;\\text{ is not }\\;x=2",
+   "animation": "The graph clears; the closing line lands and the words \"not x = 2\" pulse once.",
+   "visible_blocks": [
+    "note"
+   ],
+   "start_sec": 89.04
+  },
+  {
+   "index": 8,
+   "scene": "s02",
+   "scene_title": "§3.1 · The hole in the graph",
+   "section": "§3.1 · The hole",
+   "step_in_scene": 1,
+   "chip": "the hole",
+   "line": "دلوقتي المثال اللي بيوّرّك إن الـ limit حاجة تانية خالص عن قيمة الدالة.",
+   "audio": "audio/step-008.wav",
+   "scene_audio": "audio/s02.mp3",
+   "duration_sec": 5.48,
+   "screen_katex": "f(x)=\\dfrac{x^{2}-4}{x-2}",
+   "animation": "The fraction writes itself and the denominator is underlined.",
+   "visible_blocks": [
+    "fn"
+   ],
+   "start_sec": 0.0
+  },
+  {
+   "index": 9,
+   "scene": "s02",
+   "scene_title": "§3.1 · The hole in the graph",
+   "section": "§3.1 · The hole",
+   "step_in_scene": 2,
+   "chip": "undefined at 2",
+   "line": "f of x يساوي x تربيع minus four، على x minus two. لو عوّضت بـ two، البسط بيطلع صفر والمقام بيطلع صفر. يبقى f عند two مش معرّفة أصلاً.",
+   "audio": "audio/step-009.wav",
+   "scene_audio": "audio/s02.mp3",
+   "duration_sec": 16.64,
+   "screen_katex": "f(x)=\\dfrac{x^{2}-4}{x-2}",
+   "animation": "The substitution shows 0/0 under the rule, both zeros in red.",
+   "visible_blocks": [
+    "fn"
+   ],
+   "start_sec": 5.48
+  },
+  {
+   "index": 10,
+   "scene": "s02",
+   "scene_title": "§3.1 · The hole in the graph",
+   "section": "§3.1 · The hole",
+   "step_in_scene": 3,
+   "chip": "a hole, not a point",
+   "line": "وعلى الرسم: الخط ماشي عادي، بس عند النقطة two فيه hole، يعني دايرة فاضية مش نقطة مليانة. الحتة دي الدالة مش موجودة فيها.",
+   "audio": "audio/step-010.wav",
+   "scene_audio": "audio/s02.mp3",
+   "duration_sec": 10.92,
+   "screen_katex": "f(x)=\\dfrac{x^{2}-4}{x-2},\\quad \\text{hole at }(2,4)",
+   "animation": "The graph draws as a straight line, then the point (2,4) is punched out: the filled dot becomes an open circle.",
+   "visible_blocks": [
+    "gr"
+   ],
+   "start_sec": 22.12
+  },
+  {
+   "index": 11,
+   "scene": "s02",
+   "scene_title": "§3.1 · The hole in the graph",
+   "section": "§3.1 · The hole",
+   "step_in_scene": 4,
+   "chip": "from the left",
+   "line": "طيب الـ limit؟ من الشمال: 1.9 يدينا 3.9، و 1.99 يدينا 3.99، و 1.999 يدينا 3.999. لاحظ إننا بنقرّب من أربعة وإحنا لسه بعيد عن الـ hole.",
+   "audio": "audio/step-011.wav",
+   "scene_audio": "audio/s02.mp3",
+   "duration_sec": 22.48,
+   "screen_katex": "\\begin{array}{c|ccccc} x & 1.9 & 1.99 & 1.999 & 2.001 & 2.01\\\\ \\hline f(x) & 3.9 & 3.99 & 3.999 & 4.001 & 4.01 \\end{array}",
+   "animation": "The table writes itself left of centre, three columns landing one at a time.",
+   "visible_blocks": [
+    "tbl"
+   ],
+   "start_sec": 33.04
+  },
+  {
+   "index": 12,
+   "scene": "s02",
+   "scene_title": "§3.1 · The hole in the graph",
+   "section": "§3.1 · The hole",
+   "step_in_scene": 5,
+   "chip": "from the right",
+   "line": "ومن اليمين: 2.001 يدينا 4.001، و 2.01 يدينا 4.01. الاتنين بيعملوا إيه؟ بيقرّبوا من four.",
+   "audio": "audio/step-012.wav",
+   "scene_audio": "audio/s02.mp3",
+   "duration_sec": 15.92,
+   "screen_katex": "\\begin{array}{c|ccccc} x & 1.9 & 1.99 & 1.999 & 2.001 & 2.01\\\\ \\hline f(x) & 3.9 & 3.99 & 3.999 & 4.001 & 4.01 \\end{array}",
+   "animation": "The right-hand columns land, and the two runs of numbers are seen pointing at the same value.",
+   "visible_blocks": [
+    "tbl"
+   ],
+   "start_sec": 55.52
+  },
+  {
+   "index": 13,
+   "scene": "s02",
+   "scene_title": "§3.1 · The hole in the graph",
+   "section": "§3.1 · The hole",
+   "step_in_scene": 6,
+   "chip": "lim = 4",
+   "line": "يبقى الـ limit يساوي four، مع إن f عند two مش موجودة. وده مش تناقض: الـ limit بيسأل عن الجيران، مش عن النقطة نفسها.",
+   "audio": "audio/step-013.wav",
+   "scene_audio": "audio/s02.mp3",
+   "duration_sec": 10.04,
+   "screen_katex": "\\lim_{x\\to 2}\\dfrac{x^{2}-4}{x-2}=4,\\qquad f(2)\\ \\text{is undefined}",
+   "animation": "The table clears; the conclusion lands under the graph with the hole still visible.",
+   "visible_blocks": [
+    "rule"
+   ],
+   "start_sec": 71.44
+  },
+  {
+   "index": 14,
+   "scene": "s02",
+   "scene_title": "§3.1 · The hole in the graph",
+   "section": "§3.1 · The hole",
+   "step_in_scene": 7,
+   "chip": "the takeaway",
+   "line": "والجملة اللي تحفظها من المشهد ده: الـ hole في الرسم مش بتمنع الـ limit من إنه يكون موجود. الـ hole بتخص قيمة الدالة، مش الـ limit.",
+   "audio": "audio/step-014.wav",
+   "scene_audio": "audio/s02.mp3",
+   "duration_sec": 8.72,
+   "screen_katex": "\\lim_{x\\to 2}\\dfrac{x^{2}-4}{x-2}=4,\\qquad f(2)\\ \\text{is undefined}",
+   "animation": "The takeaway line lands, and the open circle pulses twice.",
+   "visible_blocks": [
+    "rule"
+   ],
+   "start_sec": 81.48
+  },
+  {
+   "index": 15,
+   "scene": "s03",
+   "scene_title": "§3.1 · One-sided limits",
+   "section": "§3.1 · One-sided limits",
+   "step_in_scene": 1,
+   "chip": "when it fails",
+   "line": "بس مش دايماً الناحيتين بيتفقوا. وفيه حالات الـ limit فيها مش موجود خالص، والسبب مش إن الحساب صعب، السبب إن الناحيتين مختلفين.",
+   "audio": "audio/step-015.wav",
+   "scene_audio": "audio/s03.mp3",
+   "duration_sec": 10.76,
+   "screen_katex": "f(x)=\\dfrac{x-2}{|x-2|}",
+   "animation": "The board clears and the fraction with the absolute value writes itself.",
+   "visible_blocks": [
+    "fn"
+   ],
+   "start_sec": 0.0
+  },
+  {
+   "index": 16,
+   "scene": "s03",
+   "scene_title": "§3.1 · One-sided limits",
+   "section": "§3.1 · One-sided limits",
+   "step_in_scene": 2,
+   "chip": "the step function",
+   "line": "المثال: f of x يساوي x minus two، على الـ absolute value بتاع x minus two. البسط والمقام شبه بعض، فخلي بالك من الإشارة.",
+   "audio": "audio/step-016.wav",
+   "scene_audio": "audio/s03.mp3",
+   "duration_sec": 11.24,
+   "screen_katex": "f(x)=\\dfrac{x-2}{|x-2|}",
+   "animation": "The piecewise bracket draws, then the two cases land on their own lines.",
+   "visible_blocks": [
+    "fn"
+   ],
+   "start_sec": 10.76
+  },
+  {
+   "index": 17,
+   "scene": "s03",
+   "scene_title": "§3.1 · One-sided limits",
+   "section": "§3.1 · One-sided limits",
+   "step_in_scene": 3,
+   "chip": "two cases",
+   "line": "أفكّها: لو x أكبر من two، البسط موجب والمقام موجب، يبقى واحد. ولو x أصغر من two، البسط سالب والمقام موجب، يبقى minus one.",
+   "audio": "audio/step-017.wav",
+   "scene_audio": "audio/s03.mp3",
+   "duration_sec": 15.84,
+   "screen_katex": "f(x)=\\begin{cases}+1, & x>2\\\\ -1, & x<2\\end{cases}",
+   "animation": "The two horizontal branches draw outward from x = 2, one above the axis and one below, each ending in an open circle.",
+   "visible_blocks": [
+    "piece"
+   ],
+   "start_sec": 22.0
+  },
+  {
+   "index": 18,
+   "scene": "s03",
+   "scene_title": "§3.1 · One-sided limits",
+   "section": "§3.1 · One-sided limits",
+   "step_in_scene": 4,
+   "chip": "left = −1",
+   "line": "من الشمال، يعني من أرقام أصغر من two، كل القيم minus one. ثابتة، مش بتتغير، مهما قرّبت.",
+   "audio": "audio/step-018.wav",
+   "scene_audio": "audio/s03.mp3",
+   "duration_sec": 9.08,
+   "screen_katex": "f(x)=\\dfrac{x-2}{|x-2|}\\quad(x<2)",
+   "animation": "An arrow slides in from the right end of the upper branch, pointing at the open circle.",
+   "visible_blocks": [
+    "gr"
+   ],
+   "start_sec": 37.84
+  },
+  {
+   "index": 19,
+   "scene": "s03",
+   "scene_title": "§3.1 · One-sided limits",
+   "section": "§3.1 · One-sided limits",
+   "step_in_scene": 5,
+   "chip": "right = +1",
+   "line": "ومن اليمين، من أرقام أكبر من two، كل القيم one. برضه ثابتة. الخطين متوازيين، وبينهم فرق، والنقطة two نفسها فاضية.",
+   "audio": "audio/step-019.wav",
+   "scene_audio": "audio/s03.mp3",
+   "duration_sec": 13.68,
+   "screen_katex": "f(x)=\\dfrac{x-2}{|x-2|}\\quad(x>2)",
+   "animation": "An arrow slides in from the left end of the lower branch, pointing at the other open circle.",
+   "visible_blocks": [
+    "gr"
+   ],
+   "start_sec": 46.92
+  },
+  {
+   "index": 20,
+   "scene": "s03",
+   "scene_title": "§3.1 · One-sided limits",
+   "section": "§3.1 · One-sided limits",
+   "step_in_scene": 6,
+   "chip": "no limit",
+   "line": "الاثنين مش متساويين، يبقى الـ limit عند two مش موجود. وده أول مرة نشوف فيها limit مش موجود لسبب مفهوم، مش لأن الدالة غريبة.",
+   "audio": "audio/step-020.wav",
+   "scene_audio": "audio/s03.mp3",
+   "duration_sec": 9.36,
+   "screen_katex": "\\lim_{x\\to 2}f(x)\\;\\text{does not exist}",
+   "animation": "Both branches dim and the verdict lands: the limit does not exist.",
+   "visible_blocks": [
+    "dne"
+   ],
+   "start_sec": 60.6
+  },
+  {
+   "index": 21,
+   "scene": "s03",
+   "scene_title": "§3.1 · One-sided limits",
+   "section": "§3.1 · One-sided limits",
+   "step_in_scene": 7,
+   "chip": "x → 2⁻",
+   "line": "لكن كل ناحية لوحدها ليها اسم ورمز: الـ left-hand limit بتاعها minus one، وبنكتبها بـ minus صغيرة فوق الـ two جنب السهم.",
+   "audio": "audio/step-021.wav",
+   "scene_audio": "audio/s03.mp3",
+   "duration_sec": 9.8,
+   "screen_katex": "\\lim_{x\\to 2^{-}}f(x)=-1",
+   "animation": "The left-hand reading lands, the minus sign above the 2 highlighted.",
+   "visible_blocks": [
+    "one"
+   ],
+   "start_sec": 69.96
+  },
+  {
+   "index": 22,
+   "scene": "s03",
+   "scene_title": "§3.1 · One-sided limits",
+   "section": "§3.1 · One-sided limits",
+   "step_in_scene": 8,
+   "chip": "x → 2⁺",
+   "line": "والـ right-hand limit بتاعها one، بـ plus صغيرة فوق الـ two. والاتنين دول هما الأساس اللي هنبني عليه كل حاجة بعد كده، حتى الـ continuity.",
+   "audio": "audio/step-022.wav",
+   "scene_audio": "audio/s03.mp3",
+   "duration_sec": 11.16,
+   "screen_katex": "\\lim_{x\\to 2^{+}}f(x)=+1",
+   "animation": "The right-hand reading lands beside it, the plus sign above the 2 highlighted.",
+   "visible_blocks": [
+    "one",
+    "two"
+   ],
+   "start_sec": 79.76
+  },
+  {
+   "index": 23,
+   "scene": "s04",
+   "scene_title": "§3.2 · When the two sides agree",
+   "section": "§3.2 · One-sided and two-sided",
+   "step_in_scene": 1,
+   "chip": "the two-sided rule",
+   "line": "القانون اللي بيجمع الاتنين: الـ limit موجود ويساوي L، لو الـ left-hand والـ right-hand موجودين ومتساويين، والاتنين يساووا L.",
+   "audio": "audio/step-023.wav",
+   "scene_audio": "audio/s04.mp3",
+   "duration_sec": 10.56,
+   "screen_katex": "\\lim_{x\\to a}f(x)=L\\;\\iff\\;\\lim_{x\\to a^{-}}f(x)=\\lim_{x\\to a^{+}}f(x)=L",
+   "animation": "The two-sided rule writes itself, the two one-sided limits landing first and the L filling in last.",
+   "visible_blocks": [
+    "rule"
+   ],
+   "start_sec": 0.0
+  },
+  {
+   "index": 24,
+   "scene": "s04",
+   "scene_title": "§3.2 · When the two sides agree",
+   "section": "§3.2 · One-sided and two-sided",
+   "step_in_scene": 2,
+   "chip": "x = 0 · continuous",
+   "line": "وعشان الكلام يبقى ملموس، خد رسمة واحدة فيها تلات حالات. عند x يساوي صفر: الدالة ماشية عادي، f عند صفر بصفر، والناحيتين بصفر، يبقى الـ limit صفر.",
+   "audio": "audio/step-024.wav",
+   "scene_audio": "audio/s04.mp3",
+   "duration_sec": 12.84,
+   "screen_katex": "\\text{one graph, three verdicts}",
+   "animation": "The graph draws from left to right, the point at x = 0 marked and labelled as it is passed.",
+   "visible_blocks": [
+    "gr"
+   ],
+   "start_sec": 10.56
+  },
+  {
+   "index": 25,
+   "scene": "s04",
+   "scene_title": "§3.2 · When the two sides agree",
+   "section": "§3.2 · One-sided and two-sided",
+   "step_in_scene": 3,
+   "chip": "x = 1 · jump",
+   "line": "عند x يساوي واحد: من الشمال القيمة واحد، ومن اليمين القيمة two. فيه jump، يعني قفزة في الرسم، والدالة مش متصلة عند واحد.",
+   "audio": "audio/step-025.wav",
+   "scene_audio": "audio/s04.mp3",
+   "duration_sec": 16.44,
+   "screen_katex": "x=1:\\;\\lim^{-}=1,\\;\\lim^{+}=2\\;\\Longrightarrow\\;\\text{jump}",
+   "animation": "The reading at x = 1 lands, and the two branch ends at the jump are bracketed in red.",
+   "visible_blocks": [
+    "gr",
+    "jump"
+   ],
+   "start_sec": 23.4
+  },
+  {
+   "index": 26,
+   "scene": "s04",
+   "scene_title": "§3.2 · When the two sides agree",
+   "section": "§3.2 · One-sided and two-sided",
+   "step_in_scene": 4,
+   "chip": "limit does not exist",
+   "line": "الناحيتين مش متساويين، يبقى الـ limit عند واحد مش موجود. وحتى لو f عند واحد معرّفة، الـ limit مش بيهتم بيها.",
+   "audio": "audio/step-026.wav",
+   "scene_audio": "audio/s04.mp3",
+   "duration_sec": 8.72,
+   "screen_katex": "\\lim_{x\\to 1}f(x)\\;\\text{does not exist}",
+   "animation": "The verdict for x = 1 lands, the words \"does not exist\" in red.",
+   "visible_blocks": [
+    "gr",
+    "dne"
+   ],
+   "start_sec": 39.84
+  },
+  {
+   "index": 27,
+   "scene": "s04",
+   "scene_title": "§3.2 · When the two sides agree",
+   "section": "§3.2 · One-sided and two-sided",
+   "step_in_scene": 5,
+   "chip": "x = 3 · agree",
+   "line": "وعند x يساوي تلاتة: من الشمال four، ومن اليمين four. متساويين، يبقى الـ limit يساوي four.",
+   "audio": "audio/step-027.wav",
+   "scene_audio": "audio/s04.mp3",
+   "duration_sec": 9.2,
+   "screen_katex": "\\lim_{x\\to 3}f(x)=4",
+   "animation": "The reading at x = 3 lands and the two sides are seen meeting at the same height.",
+   "visible_blocks": [
+    "gr"
+   ],
+   "start_sec": 48.56
+  },
+  {
+   "index": 28,
+   "scene": "s04",
+   "scene_title": "§3.2 · When the two sides agree",
+   "section": "§3.2 · One-sided and two-sided",
+   "step_in_scene": 6,
+   "chip": "hole at 3",
+   "line": "بس عند تلاتة نفسها فيه hole: f عند تلاتة مش معرّفة. والـ limit برضه four، لأن الـ hole مش بتغيّر اللي بيحصل حواليها.",
+   "audio": "audio/step-028.wav",
+   "scene_audio": "audio/s04.mp3",
+   "duration_sec": 10.2,
+   "screen_katex": "x=3:\\;\\lim^{-}=\\lim^{+}=4,\\;\\text{but}\\;f(3)\\;\\text{undefined}",
+   "animation": "The hole at x = 3 is punched out and labelled, the limit value staying on screen.",
+   "visible_blocks": [
+    "gr",
+    "hole"
+   ],
+   "start_sec": 57.76
+  },
+  {
+   "index": 29,
+   "scene": "s04",
+   "scene_title": "§3.2 · When the two sides agree",
+   "section": "§3.2 · One-sided and two-sided",
+   "step_in_scene": 7,
+   "chip": "the takeaway",
+   "line": "يعني الخلاصة: الـ limit بيتحدد من الناحيتين، وقيمة f عند النقطة حكاية تانية. وده بالظبط الفرق اللي هيوصلنا للـ continuity في آخر الفصل.",
+   "audio": "audio/step-029.wav",
+   "scene_audio": "audio/s04.mp3",
+   "duration_sec": 11.44,
+   "screen_katex": "\\text{the limit reads the neighbours, not the point}",
+   "animation": "The graph clears; the takeaway lands and holds.",
+   "visible_blocks": [
+    "gr",
+    "sum"
+   ],
+   "start_sec": 67.96
+  },
+  {
+   "index": 30,
+   "scene": "s05",
+   "scene_title": "§3.3 · The limit laws",
+   "section": "§3.3 · Limit laws",
+   "step_in_scene": 1,
+   "chip": "the laws",
+   "line": "طيب إزاي بنحسب limits من غير رسم؟ بقوانين. والقوانين دي بتقولك إنك تقدر تفكّ المسألة الكبيرة لمسائل صغيرة، وتحسب كل واحدة لوحدها.",
+   "audio": "audio/step-030.wav",
+   "scene_audio": "audio/s05.mp3",
+   "duration_sec": 14.24,
+   "screen_katex": "\\lim_{x\\to a}c=c,\\qquad \\lim_{x\\to a}x=a",
+   "animation": "The board clears; the law lines are laid out in a stack, all hidden.",
+   "visible_blocks": [
+    "l12"
+   ],
+   "start_sec": 0.0
+  },
+  {
+   "index": 31,
+   "scene": "s05",
+   "scene_title": "§3.3 · The limit laws",
+   "section": "§3.3 · Limit laws",
+   "step_in_scene": 2,
+   "chip": "constants and x",
+   "line": "أول اتنين أبسط حاجة في الدنيا: الـ limit بتاع الثابت c هو c نفسه. والـ limit بتاع x لما x تقرّب من a هو a.",
+   "audio": "audio/step-031.wav",
+   "scene_audio": "audio/s05.mp3",
+   "duration_sec": 9.0,
+   "screen_katex": "\\lim_{x\\to a}c=c,\\qquad \\lim_{x\\to a}x=a",
+   "animation": "The constant and identity laws land first, each one popping in as it is said.",
+   "visible_blocks": [
+    "l12"
+   ],
+   "start_sec": 14.24
+  },
+  {
+   "index": 32,
+   "scene": "s05",
+   "scene_title": "§3.3 · The limit laws",
+   "section": "§3.3 · Limit laws",
+   "step_in_scene": 3,
+   "chip": "sum and difference",
+   "line": "الجمع والطرح: الـ limit بتاع المجموع يساوي مجموع الـ limits. والفرق كذلك. يعني تقدر تفصلهم.",
+   "audio": "audio/step-032.wav",
+   "scene_audio": "audio/s05.mp3",
+   "duration_sec": 8.84,
+   "screen_katex": "\\lim\\,[f(x)\\pm g(x)]=\\lim f(x)\\pm\\lim g(x)",
+   "animation": "The sum and difference law lands underneath.",
+   "visible_blocks": [
+    "l34"
+   ],
+   "start_sec": 23.24
+  },
+  {
+   "index": 33,
+   "scene": "s05",
+   "scene_title": "§3.3 · The limit laws",
+   "section": "§3.3 · Limit laws",
+   "step_in_scene": 4,
+   "chip": "constant multiple",
+   "line": "الضرب في ثابت: الثابت بيطلع بره الـ limit، مش بيأثر فيه.",
+   "audio": "audio/step-033.wav",
+   "scene_audio": "audio/s05.mp3",
+   "duration_sec": 6.4,
+   "screen_katex": "\\lim\\,[c\\,f(x)]=c\\,\\lim f(x)",
+   "animation": "The constant-multiple law lands and the c lifts out of the bracket to show it moving outside.",
+   "visible_blocks": [
+    "l5"
+   ],
+   "start_sec": 32.08
+  },
+  {
+   "index": 34,
+   "scene": "s05",
+   "scene_title": "§3.3 · The limit laws",
+   "section": "§3.3 · Limit laws",
+   "step_in_scene": 5,
+   "chip": "product and quotient",
+   "line": "الضرب: limit الضرب يساوي ضرب الـ limits. والقسمة كذلك، بشرط إن الـ limit بتاع المقام مش صفر، وإلا القسمة مش مسموحة.",
+   "audio": "audio/step-034.wav",
+   "scene_audio": "audio/s05.mp3",
+   "duration_sec": 11.44,
+   "screen_katex": "\\lim\\,[f(x)g(x)]=\\lim f\\cdot\\lim g,\\qquad \\lim\\dfrac{f}{g}=\\dfrac{\\lim f}{\\lim g}\\;(\\lim g\\neq 0)",
+   "animation": "The product and quotient laws land, the quotient carrying its condition in smaller type.",
+   "visible_blocks": [
+    "l67"
+   ],
+   "start_sec": 38.48
+  },
+  {
+   "index": 35,
+   "scene": "s05",
+   "scene_title": "§3.3 · The limit laws",
+   "section": "§3.3 · Limit laws",
+   "step_in_scene": 6,
+   "chip": "powers and roots",
+   "line": "والأس والجذر: الـ limit بتاع القوة يساوي القوة بتاعة الـ limit. والجذر كذلك، طالما الجذر معرّف عند النقطة دي.",
+   "audio": "audio/step-035.wav",
+   "scene_audio": "audio/s05.mp3",
+   "duration_sec": 10.32,
+   "screen_katex": "\\lim\\,[f(x)]^{n}=\\Big[\\lim f\\Big]^{n},\\qquad \\lim\\sqrt[n]{f}=\\sqrt[n]{\\lim f}",
+   "animation": "The powers and roots land, the exponent moving outside the limit bracket.",
+   "visible_blocks": [
+    "l8"
+   ],
+   "start_sec": 49.92
+  },
+  {
+   "index": 36,
+   "scene": "s05",
+   "scene_title": "§3.3 · The limit laws",
+   "section": "§3.3 · Limit laws",
+   "step_in_scene": 7,
+   "chip": "the condition",
+   "line": "بس خد بالك من الشرط المكتوب تحت: كل القوانين دي شغالة بشرط إن الـ limits الأصلية موجودة. لو واحد منهم مش موجود، مفيش قانون تتكلم بيه.",
+   "audio": "audio/step-036.wav",
+   "scene_audio": "audio/s05.mp3",
+   "duration_sec": 11.68,
+   "screen_katex": "\\text{all of this needs }\\lim f\\text{ and }\\lim g\\text{ to exist}",
+   "animation": "The condition line lands at the bottom and pulses, everything above it dimming.",
+   "visible_blocks": [
+    "warn"
+   ],
+   "start_sec": 60.24
+  },
+  {
+   "index": 37,
+   "scene": "s06",
+   "scene_title": "§3.3 · Direct substitution",
+   "section": "§3.3 · Direct substitution",
+   "step_in_scene": 1,
+   "chip": "the first tool",
+   "line": "أول أداة في إيدك، وأبسط واحدة: direct substitution. عوّض بـ a في الدالة، وشوف طلع إيه.",
+   "audio": "audio/step-037.wav",
+   "scene_audio": "audio/s06.mp3",
+   "duration_sec": 7.12,
+   "screen_katex": "\\text{put }x=a\\text{ in, and read the answer}",
+   "animation": "The one-line rule lands on an empty board.",
+   "visible_blocks": [
+    "rule"
+   ],
+   "start_sec": 0.0
+  },
+  {
+   "index": 38,
+   "scene": "s06",
+   "scene_title": "§3.3 · Direct substitution",
+   "section": "§3.3 · Direct substitution",
+   "step_in_scene": 2,
+   "chip": "worked · 1",
+   "line": "مثال من الكتاب: الـ limit بتاع three x تربيع plus two x minus five، لما x تقرّب من minus three.",
+   "audio": "audio/step-038.wav",
+   "scene_audio": "audio/s06.mp3",
+   "duration_sec": 10.72,
+   "screen_katex": "\\lim_{x\\to -3}\\left(3x^{2}+2x-5\\right)",
+   "animation": "The first example writes itself, the limit arrow drawing under the x.",
+   "visible_blocks": [
+    "ex1"
+   ],
+   "start_sec": 7.12
+  },
+  {
+   "index": 39,
+   "scene": "s06",
+   "scene_title": "§3.3 · Direct substitution",
+   "section": "§3.3 · Direct substitution",
+   "step_in_scene": 3,
+   "chip": "= 16",
+   "line": "عوّض: three في تسعة، plus two في minus three، minus خمسة. يبقى 27 minus ستة minus خمسة، يساوي ستاشر. الـ limit ستاشر.",
+   "audio": "audio/step-039.wav",
+   "scene_audio": "audio/s06.mp3",
+   "duration_sec": 14.2,
+   "screen_katex": "3(9)+2(-3)-5=27-6-5=16",
+   "animation": "The substitution expands and resolves to 16, each step appearing as it is spoken.",
+   "visible_blocks": [
+    "ex1",
+    "ex1b"
+   ],
+   "start_sec": 17.84
+  },
+  {
+   "index": 40,
+   "scene": "s06",
+   "scene_title": "§3.3 · Direct substitution",
+   "section": "§3.3 · Direct substitution",
+   "step_in_scene": 4,
+   "chip": "justify each step",
+   "line": "ولو الدكتور طلب منك تبرّر كل خطوة، زي ما الكتاب بيقول: القوة بتاعة الـ limit هي الـ limit بتاعة القوة، والمجموع مجموع الـ limits، والثابت بيطلع بره. كل سطر في الحل وراه قانون.",
+   "audio": "audio/step-040.wav",
+   "scene_audio": "audio/s06.mp3",
+   "duration_sec": 15.16,
+   "screen_katex": "\\lim(3x^{2}+2x-5)=3\\big(\\lim x\\big)^{2}+2\\lim x-\\lim 5",
+   "animation": "The justification line writes itself under the example, each law named beside the step it covers.",
+   "visible_blocks": [
+    "ex1",
+    "ex1b",
+    "law"
+   ],
+   "start_sec": 32.04
+  },
+  {
+   "index": 41,
+   "scene": "s06",
+   "scene_title": "§3.3 · Direct substitution",
+   "section": "§3.3 · Direct substitution",
+   "step_in_scene": 5,
+   "chip": "= −5/4",
+   "line": "مثال تاني: three x plus two، على x minus five، عند واحد. يبقى خمسة على minus أربعة، يعني minus خمسة على أربعة. كسر عادي، خلاص.",
+   "audio": "audio/step-041.wav",
+   "scene_audio": "audio/s06.mp3",
+   "duration_sec": 13.84,
+   "screen_katex": "\\lim_{x\\to 1}\\dfrac{3x+2}{x-5}=\\dfrac{5}{-4}=-\\dfrac{5}{4}",
+   "animation": "The second example lands, and the fraction simplifies to −5/4 in place.",
+   "visible_blocks": [
+    "law",
+    "ex2"
+   ],
+   "start_sec": 47.2
+  },
+  {
+   "index": 42,
+   "scene": "s06",
+   "scene_title": "§3.3 · Direct substitution",
+   "section": "§3.3 · Direct substitution",
+   "step_in_scene": 6,
+   "chip": "= 16",
+   "line": "ومثال تالت، وهو اللي في الكتاب علامة استفهام: x تكعيب plus two x تربيع عند two. تمنية plus تمنية، يساوي ستاشر.",
+   "audio": "audio/step-042.wav",
+   "scene_audio": "audio/s06.mp3",
+   "duration_sec": 13.6,
+   "screen_katex": "\\lim_{x\\to 2}\\left(x^{3}+2x^{2}\\right)=8+8=16",
+   "animation": "The third example lands, 8 + 8 resolving to 16.",
+   "visible_blocks": [
+    "law",
+    "ex3"
+   ],
+   "start_sec": 61.04
+  },
+  {
+   "index": 43,
+   "scene": "s06",
+   "scene_title": "§3.3 · Direct substitution",
+   "section": "§3.3 · Direct substitution",
+   "step_in_scene": 7,
+   "chip": "a number is the answer",
+   "line": "لو التعويض طلع رقم، يبقى ده الـ limit وخلاص، مفيش شغل زيادة ولا تحليل ولا حاجة.",
+   "audio": "audio/step-043.wav",
+   "scene_audio": "audio/s06.mp3",
+   "duration_sec": 6.36,
+   "screen_katex": "\\text{a number }\\Longrightarrow\\text{ that is the limit}",
+   "animation": "The verdict lands: a number is the answer.",
+   "visible_blocks": [
+    "law",
+    "ok"
+   ],
+   "start_sec": 74.64
+  },
+  {
+   "index": 44,
+   "scene": "s06",
+   "scene_title": "§3.3 · Direct substitution",
+   "section": "§3.3 · Direct substitution",
+   "step_in_scene": 8,
+   "chip": "0/0 is not an answer",
+   "line": "بس لو طلع صفر على صفر، دي مش إجابة: دي إشارة إن فيه شغل لازم تعمله، واسمها indeterminate form. ولو طلع رقم على صفر، الـ limit غالباً مش موجود أو بيروح للانفينيتي.",
+   "audio": "audio/step-044.wav",
+   "scene_audio": "audio/s06.mp3",
+   "duration_sec": 13.6,
+   "screen_katex": "\\dfrac{0}{0}\\;\\text{indeterminate}\\qquad \\dfrac{c}{0}\\;\\text{no limit or }\\infty",
+   "animation": "The two bad cases land side by side, 0/0 and c/0, each with its reading.",
+   "visible_blocks": [
+    "law",
+    "bad"
+   ],
+   "start_sec": 81.0
+  },
+  {
+   "index": 45,
+   "scene": "s07",
+   "scene_title": "§3.4 · The toolbox",
+   "section": "§3.4 · Techniques",
+   "step_in_scene": 1,
+   "chip": "what 0/0 means",
+   "line": "الصفر على صفر معناها حاجة واحدة: فيه عامل مشترك بين البسط والمقام، وده العامل اللي بيخليهم الاتنين صفر عند النقطة. مهمتك تشيله.",
+   "audio": "audio/step-045.wav",
+   "scene_audio": "audio/s07.mp3",
+   "duration_sec": 9.8,
+   "screen_katex": "\\dfrac{0}{0}\\;\\Longrightarrow\\;\\text{a common factor is hiding}",
+   "animation": "The 0/0 statement writes itself with both zeros in red.",
+   "visible_blocks": [
+    "zero"
+   ],
+   "start_sec": 0.0
+  },
+  {
+   "index": 46,
+   "scene": "s07",
+   "scene_title": "§3.4 · The toolbox",
+   "section": "§3.4 · Techniques",
+   "step_in_scene": 2,
+   "chip": "1 · factor",
+   "line": "الأداة الأولى، وهي الأكثر استخداماً: factor. حلّل البسط والمقام، واختصر العامل المشترك، وبعدين عوّض.",
+   "audio": "audio/step-046.wav",
+   "scene_audio": "audio/s07.mp3",
+   "duration_sec": 9.68,
+   "screen_katex": "\\text{1. factor and cancel}",
+   "animation": "The factor line lands and the two brackets are drawn inside it.",
+   "visible_blocks": [
+    "t1"
+   ],
+   "start_sec": 9.8
+  },
+  {
+   "index": 47,
+   "scene": "s07",
+   "scene_title": "§3.4 · The toolbox",
+   "section": "§3.4 · Techniques",
+   "step_in_scene": 3,
+   "chip": "2 · common denominator",
+   "line": "الأداة التانية: لو جوه الكسر كسور تانية، وحّد المقامات الأول، وبعدين اقسم. من غير توحيد المقامات مش هتشوف العامل المشترك.",
+   "audio": "audio/step-047.wav",
+   "scene_audio": "audio/s07.mp3",
+   "duration_sec": 9.84,
+   "screen_katex": "\\text{2. common denominator}",
+   "animation": "The common-denominator line lands.",
+   "visible_blocks": [
+    "t2"
+   ],
+   "start_sec": 19.48
+  },
+  {
+   "index": 48,
+   "scene": "s07",
+   "scene_title": "§3.4 · The toolbox",
+   "section": "§3.4 · Techniques",
+   "step_in_scene": 4,
+   "chip": "3 · long division",
+   "line": "الأداة التالتة: long division، وبنستخدمها لما درجة البسط تبقى أكبر من درجة المقام، فمفيش تحليل ينفع.",
+   "audio": "audio/step-048.wav",
+   "scene_audio": "audio/s07.mp3",
+   "duration_sec": 8.24,
+   "screen_katex": "\\text{3. long division}",
+   "animation": "The long-division line lands, the division bracket drawn beside it.",
+   "visible_blocks": [
+    "t3"
+   ],
+   "start_sec": 29.32
+  },
+  {
+   "index": 49,
+   "scene": "s07",
+   "scene_title": "§3.4 · The toolbox",
+   "section": "§3.4 · Techniques",
+   "step_in_scene": 5,
+   "chip": "4 · rationalize",
+   "line": "الأداة الرابعة: rationalize. لو فيه جذر، اضرب البسط والمقام في المرافق، فوق وتحت، عشان الجذر يطلع من الفرق.",
+   "audio": "audio/step-049.wav",
+   "scene_audio": "audio/s07.mp3",
+   "duration_sec": 10.24,
+   "screen_katex": "\\text{4. rationalize: }\\times\\dfrac{\\text{conjugate}}{\\text{conjugate}}",
+   "animation": "The rationalize line lands, the conjugate fraction writing itself.",
+   "visible_blocks": [
+    "t4"
+   ],
+   "start_sec": 37.56
+  },
+  {
+   "index": 50,
+   "scene": "s07",
+   "scene_title": "§3.4 · The toolbox",
+   "section": "§3.4 · Techniques",
+   "step_in_scene": 6,
+   "chip": "5 · absolute value",
+   "line": "والأداة الخامسة: absolute value. هنا مفيش تعويض من الأول، بنشتغل بـ one-sided limits، من الشمال ومن اليمين، لأن الـ absolute ليه شكلين.",
+   "audio": "audio/step-050.wav",
+   "scene_audio": "audio/s07.mp3",
+   "duration_sec": 11.24,
+   "screen_katex": "\\text{5. absolute value }\\Longrightarrow\\text{ one-sided limits}",
+   "animation": "The absolute-value line lands, and the two branches of the definition are sketched.",
+   "visible_blocks": [
+    "t5"
+   ],
+   "start_sec": 47.8
+  },
+  {
+   "index": 51,
+   "scene": "s07",
+   "scene_title": "§3.4 · The toolbox",
+   "section": "§3.4 · Techniques",
+   "step_in_scene": 7,
+   "chip": "the factoring kit",
+   "line": "وقبل ما تبدأ، خلّي معاك عدّة التحليل: فرق مربعين، ومربع كامل، وفرق تكعيبين. التلاتة دول بيحلّوا أغلب مسائل الصفر على صفر اللي هتشوفها.",
+   "audio": "audio/step-051.wav",
+   "scene_audio": "audio/s07.mp3",
+   "duration_sec": 10.56,
+   "screen_katex": "a^{2}-b^{2}=(a-b)(a+b),\\quad (a\\pm b)^{2},\\quad a^{3}-b^{3}=(a-b)(a^{2}+ab+b^{2})",
+   "animation": "The three identities land in a stack, the difference of cubes last, each one appearing as it is named.",
+   "visible_blocks": [
+    "t5",
+    "kit"
+   ],
+   "start_sec": 59.04
+  },
+  {
+   "index": 52,
+   "scene": "s07",
+   "scene_title": "§3.4 · The toolbox",
+   "section": "§3.4 · Techniques",
+   "step_in_scene": 8,
+   "chip": "the rule",
+   "line": "والقاعدة الجامعة لكل الخمسة: أي حاجة بتخلي المقام صفر، لازم تطلع من المسألة قبل ما تعوّض. التعويض آخر خطوة، مش أول خطوة.",
+   "audio": "audio/step-052.wav",
+   "scene_audio": "audio/s07.mp3",
+   "duration_sec": 9.96,
+   "screen_katex": "\\text{remove whatever makes the denominator }0,\\text{ then substitute}",
+   "animation": "The summary rule appears at the bottom and holds while everything above it dims.",
+   "visible_blocks": [
+    "kit",
+    "sum"
+   ],
+   "start_sec": 69.6
+  },
+  {
+   "index": 53,
+   "scene": "s08",
+   "scene_title": "§3.4 · Worked: factor and cancel",
+   "section": "§3.4 · Worked: factoring",
+   "step_in_scene": 1,
+   "chip": "worked · factor",
+   "line": "نبدأ بأول مثال، وهو اللي في الكتاب: x تربيع minus three x plus two، على x minus two، لما x تقرّب من two.",
+   "audio": "audio/step-053.wav",
+   "scene_audio": "audio/s08.mp3",
+   "duration_sec": 10.28,
+   "screen_katex": "\\lim_{x\\to 2}\\dfrac{x^{2}-3x+2}{x-2}",
+   "animation": "The example writes itself on an empty board.",
+   "visible_blocks": [
+    "ex"
+   ],
+   "start_sec": 0.0
+  },
+  {
+   "index": 54,
+   "scene": "s08",
+   "scene_title": "§3.4 · Worked: factor and cancel",
+   "section": "§3.4 · Worked: factoring",
+   "step_in_scene": 2,
+   "chip": "direct substitution fails",
+   "line": "عوّض بـ two: أربعة minus ستة plus two، يساوي صفر. والمقام two minus two، صفر. يبقى صفر على صفر، والتعويض فشل.",
+   "audio": "audio/step-054.wav",
+   "scene_audio": "audio/s08.mp3",
+   "duration_sec": 15.2,
+   "screen_katex": "\\dfrac{4-6+2}{2-2}=\\dfrac{0}{0}",
+   "animation": "The substitution runs and 0/0 lands in red.",
+   "visible_blocks": [
+    "sub"
+   ],
+   "start_sec": 10.28
+  },
+  {
+   "index": 55,
+   "scene": "s08",
+   "scene_title": "§3.4 · Worked: factor and cancel",
+   "section": "§3.4 · Worked: factoring",
+   "step_in_scene": 3,
+   "chip": "factor the top",
+   "line": "حلّل البسط: عايز رقمين حاصل ضربهم two ومجموعهم minus three. هما minus one و minus two. يبقى x minus one، في x minus two.",
+   "audio": "audio/step-055.wav",
+   "scene_audio": "audio/s08.mp3",
+   "duration_sec": 13.92,
+   "screen_katex": "\\dfrac{(x-1)(x-2)}{x-2}",
+   "animation": "The numerator factors and the two brackets slide into place.",
+   "visible_blocks": [
+    "fac"
+   ],
+   "start_sec": 25.48
+  },
+  {
+   "index": 56,
+   "scene": "s08",
+   "scene_title": "§3.4 · Worked: factor and cancel",
+   "section": "§3.4 · Worked: factoring",
+   "step_in_scene": 4,
+   "chip": "cancel",
+   "line": "والمقام هو x minus two. العامل المشترك باين قدامك، اختصره من فوق ومن تحت. ده مسموح لأننا في الـ limit، و x مش بيساوي two بالظبط.",
+   "audio": "audio/step-056.wav",
+   "scene_audio": "audio/s08.mp3",
+   "duration_sec": 11.2,
+   "screen_katex": "\\dfrac{(x-1)\\cancel{(x-2)}}{\\cancel{(x-2)}}=x-1",
+   "animation": "The common factor is struck through top and bottom as it is cancelled.",
+   "visible_blocks": [
+    "can"
+   ],
+   "start_sec": 39.4
+  },
+  {
+   "index": 57,
+   "scene": "s08",
+   "scene_title": "§3.4 · Worked: factor and cancel",
+   "section": "§3.4 · Worked: factoring",
+   "step_in_scene": 5,
+   "chip": "same except at 2",
+   "line": "فضل x minus one. والدالتين متساويتين في كل حاجة، إلا عند two بالظبط، لأن عندها الأصلية مش معرّفة.",
+   "audio": "audio/step-057.wav",
+   "scene_audio": "audio/s08.mp3",
+   "duration_sec": 10.68,
+   "screen_katex": "\\dfrac{x^{2}-3x+2}{x-2}=x-1\\quad\\text{for }x\\neq 2",
+   "animation": "The simplified form lands with the condition x ≠ 2 beside it.",
+   "visible_blocks": [
+    "sim"
+   ],
+   "start_sec": 50.6
+  },
+  {
+   "index": 58,
+   "scene": "s08",
+   "scene_title": "§3.4 · Worked: factor and cancel",
+   "section": "§3.4 · Worked: factoring",
+   "step_in_scene": 6,
+   "chip": "lim = 1",
+   "line": "دلوقتي عوّض عادي: two minus one، يساوي واحد. يبقى الـ limit يساوي واحد.",
+   "audio": "audio/step-058.wav",
+   "scene_audio": "audio/s08.mp3",
+   "duration_sec": 7.36,
+   "screen_katex": "\\lim_{x\\to 2}(x-1)=1",
+   "animation": "The substitution resolves to 1, the answer boxed.",
+   "visible_blocks": [
+    "res"
+   ],
+   "start_sec": 61.28
+  },
+  {
+   "index": 59,
+   "scene": "s08",
+   "scene_title": "§3.4 · Worked: factor and cancel",
+   "section": "§3.4 · Worked: factoring",
+   "step_in_scene": 7,
+   "chip": "the picture",
+   "line": "وعلى الرسم: خط مستقيم، فيه hole عند x يساوي two. الـ limit هو ارتفاع الـ hole، مش قيمة الدالة عندها.",
+   "audio": "audio/step-059.wav",
+   "scene_audio": "audio/s08.mp3",
+   "duration_sec": 8.68,
+   "screen_katex": "\\dfrac{x^{2}-3x+2}{x-2}\\;\\text{with a hole at }(2,1)",
+   "animation": "The algebra clears; the line with its hole at (2,1) draws, and the open circle pulses.",
+   "visible_blocks": [
+    "gr"
+   ],
+   "start_sec": 68.64
+  },
+  {
+   "index": 60,
+   "scene": "s09",
+   "scene_title": "§3.4 · Worked: factor twice",
+   "section": "§3.4 · Worked: factor twice",
+   "step_in_scene": 1,
+   "chip": "worked · twice",
+   "line": "مثال تاني، وفيه حاجة جديدة: المرة دي البسط والمقام الاتنين فيهم العامل المشترك، والاتنين من الدرجة التانية.",
+   "audio": "audio/step-060.wav",
+   "scene_audio": "audio/s09.mp3",
+   "duration_sec": 8.84,
+   "screen_katex": "\\lim_{x\\to 2}\\dfrac{x^{2}-4x+4}{x^{2}-x-2}",
+   "animation": "The new example writes itself, both degrees visible.",
+   "visible_blocks": [
+    "ex"
+   ],
+   "start_sec": 0.0
+  },
+  {
+   "index": 61,
+   "scene": "s09",
+   "scene_title": "§3.4 · Worked: factor twice",
+   "section": "§3.4 · Worked: factor twice",
+   "step_in_scene": 2,
+   "chip": "0/0 again",
+   "line": "عوّض بـ two: أربعة minus تمنية plus أربعة، صفر. والمقام أربعة minus two minus two، صفر. يبقى صفر على صفر برضه.",
+   "audio": "audio/step-061.wav",
+   "scene_audio": "audio/s09.mp3",
+   "duration_sec": 12.72,
+   "screen_katex": "\\dfrac{4-8+4}{4-2-2}=\\dfrac{0}{0}",
+   "animation": "The substitution lands as 0/0.",
+   "visible_blocks": [
+    "sub"
+   ],
+   "start_sec": 8.84
+  },
+  {
+   "index": 62,
+   "scene": "s09",
+   "scene_title": "§3.4 · Worked: factor twice",
+   "section": "§3.4 · Worked: factor twice",
+   "step_in_scene": 3,
+   "chip": "the top",
+   "line": "حلّل البسط: ده مربع كامل. x تربيع minus four x plus four، يساوي x minus two الكل تربيع.",
+   "audio": "audio/step-062.wav",
+   "scene_audio": "audio/s09.mp3",
+   "duration_sec": 10.04,
+   "screen_katex": "x^{2}-4x+4=(x-2)^{2}",
+   "animation": "The numerator is recognised as a perfect square and rewrites itself.",
+   "visible_blocks": [
+    "num"
+   ],
+   "start_sec": 21.56
+  },
+  {
+   "index": 63,
+   "scene": "s09",
+   "scene_title": "§3.4 · Worked: factor twice",
+   "section": "§3.4 · Worked: factor twice",
+   "step_in_scene": 4,
+   "chip": "the bottom",
+   "line": "والمقام: عايز رقمين حاصل ضربهم minus two ومجموعهم minus one. هما minus two و plus one. يبقى x minus two في x plus one.",
+   "audio": "audio/step-063.wav",
+   "scene_audio": "audio/s09.mp3",
+   "duration_sec": 13.76,
+   "screen_katex": "x^{2}-x-2=(x-2)(x+1)",
+   "animation": "The denominator factors, the two brackets sliding in.",
+   "visible_blocks": [
+    "den"
+   ],
+   "start_sec": 31.6
+  },
+  {
+   "index": 64,
+   "scene": "s09",
+   "scene_title": "§3.4 · Worked: factor twice",
+   "section": "§3.4 · Worked: factor twice",
+   "step_in_scene": 5,
+   "chip": "cancel one only",
+   "line": "دلوقتي اختصر x minus two. خد بالك: من فوق كان تربيع، فبعد الاختصار فضل واحد بس فوق.",
+   "audio": "audio/step-064.wav",
+   "scene_audio": "audio/s09.mp3",
+   "duration_sec": 8.72,
+   "screen_katex": "\\dfrac{(x-2)^{\\cancel{2}}}{\\cancel{(x-2)}(x+1)}=\\dfrac{x-2}{x+1}",
+   "animation": "One factor is cancelled from top and bottom, and the squared numerator drops to a single factor.",
+   "visible_blocks": [
+    "can"
+   ],
+   "start_sec": 45.36
+  },
+  {
+   "index": 65,
+   "scene": "s09",
+   "scene_title": "§3.4 · Worked: factor twice",
+   "section": "§3.4 · Worked: factor twice",
+   "step_in_scene": 6,
+   "chip": "lim = 0",
+   "line": "فضل x minus two على x plus one. عوّض بـ two: صفر على تلاتة، يساوي صفر. الـ limit صفر.",
+   "audio": "audio/step-065.wav",
+   "scene_audio": "audio/s09.mp3",
+   "duration_sec": 8.96,
+   "screen_katex": "\\lim_{x\\to 2}\\dfrac{x-2}{x+1}=\\dfrac{0}{3}=0",
+   "animation": "The result resolves to 0/3 = 0.",
+   "visible_blocks": [
+    "res"
+   ],
+   "start_sec": 54.08
+  },
+  {
+   "index": 66,
+   "scene": "s09",
+   "scene_title": "§3.4 · Worked: factor twice",
+   "section": "§3.4 · Worked: factor twice",
+   "step_in_scene": 7,
+   "chip": "the picture",
+   "line": "يعني مش كل صفر على صفر بتطلع رقم مش صفر. ساعات الـ limit بيطلع صفر، والرسم بيوري ده: الـ hole واقعة على المحور نفسه.",
+   "audio": "audio/step-066.wav",
+   "scene_audio": "audio/s09.mp3",
+   "duration_sec": 10.16,
+   "screen_katex": "\\dfrac{x^{2}-4x+4}{x^{2}-x-2}\\;\\text{with a hole at }(2,0)",
+   "animation": "The line draws with its hole sitting on the axis, the open circle at (2,0) pulsing.",
+   "visible_blocks": [
+    "gr"
+   ],
+   "start_sec": 63.04
+  },
+  {
+   "index": 67,
+   "scene": "s10",
+   "scene_title": "§3.4 · Worked: rationalizing",
+   "section": "§3.4 · Worked: rationalizing",
+   "step_in_scene": 1,
+   "chip": "worked · root",
+   "line": "الأداة الرابعة، وهي اللي بتخوّف الناس: الجذر. المثال: الـ limit بتاع جذر y plus two، minus two، على y minus two، لما y تقرّب من two.",
+   "audio": "audio/step-067.wav",
+   "scene_audio": "audio/s10.mp3",
+   "duration_sec": 15.08,
+   "screen_katex": "\\lim_{y\\to 2}\\dfrac{\\sqrt{y+2}-2}{y-2}",
+   "animation": "The example with the root writes itself.",
+   "visible_blocks": [
+    "ex"
+   ],
+   "start_sec": 0.0
+  },
+  {
+   "index": 68,
+   "scene": "s10",
+   "scene_title": "§3.4 · Worked: rationalizing",
+   "section": "§3.4 · Worked: rationalizing",
+   "step_in_scene": 2,
+   "chip": "0/0",
+   "line": "لو عوّضت: جذر أربعة ناقص two، يعني صفر، والمقام صفر. صفر على صفر. والتعويض هنا مش هينفع، والتحليل مفيش حاجة تتحلل.",
+   "audio": "audio/step-068.wav",
+   "scene_audio": "audio/s10.mp3",
+   "duration_sec": 12.28,
+   "screen_katex": "\\dfrac{\\sqrt{4}-2}{0}=\\dfrac{0}{0}",
+   "animation": "The substitution lands as 0/0.",
+   "visible_blocks": [
+    "sub"
+   ],
+   "start_sec": 15.08
+  },
+  {
+   "index": 69,
+   "scene": "s10",
+   "scene_title": "§3.4 · Worked: rationalizing",
+   "section": "§3.4 · Worked: rationalizing",
+   "step_in_scene": 3,
+   "chip": "multiply by the conjugate",
+   "line": "الحل: اضرب البسط والمقام في المرافق بتاع البسط، وهو جذر y plus two زائد two. نضرب في نفس الحاجة فوق وتحت، فالقيمة مش بتتغير.",
+   "audio": "audio/step-069.wav",
+   "scene_audio": "audio/s10.mp3",
+   "duration_sec": 12.24,
+   "screen_katex": "\\times\\dfrac{\\sqrt{y+2}+2}{\\sqrt{y+2}+2}",
+   "animation": "The conjugate fraction appears beside the expression and multiplies across, top and bottom together.",
+   "visible_blocks": [
+    "conj"
+   ],
+   "start_sec": 27.36
+  },
+  {
+   "index": 70,
+   "scene": "s10",
+   "scene_title": "§3.4 · Worked: rationalizing",
+   "section": "§3.4 · Worked: rationalizing",
+   "step_in_scene": 4,
+   "chip": "difference of squares",
+   "line": "ليه ده بينفع؟ لأن فوق بقى فرق مربعين: الجذر تربيع ناقص أربعة. والجذر تربيع بيرجّع اللي جواه، يبقى y plus two minus four، يعني y minus two.",
+   "audio": "audio/step-070.wav",
+   "scene_audio": "audio/s10.mp3",
+   "duration_sec": 15.4,
+   "screen_katex": "\\left(\\sqrt{y+2}\\right)^{2}-2^{2}=(y+2)-4=y-2",
+   "animation": "The top becomes a difference of squares and collapses to y − 2, the root squaring away.",
+   "visible_blocks": [
+    "top"
+   ],
+   "start_sec": 39.6
+  },
+  {
+   "index": 71,
+   "scene": "s10",
+   "scene_title": "§3.4 · Worked: rationalizing",
+   "section": "§3.4 · Worked: rationalizing",
+   "step_in_scene": 5,
+   "chip": "cancel",
+   "line": "دلوقتي الـ y minus two اللي فوق بيختصر مع اللي تحت، والعامل اللي كان بيصفّر المقام مشي.",
+   "audio": "audio/step-071.wav",
+   "scene_audio": "audio/s10.mp3",
+   "duration_sec": 7.68,
+   "screen_katex": "\\dfrac{\\cancel{(y-2)}}{\\cancel{(y-2)}\\left(\\sqrt{y+2}+2\\right)}=\\dfrac{1}{\\sqrt{y+2}+2}",
+   "animation": "The cancelled factor is struck through and the simplified fraction lands.",
+   "visible_blocks": [
+    "can"
+   ],
+   "start_sec": 55.0
+  },
+  {
+   "index": 72,
+   "scene": "s10",
+   "scene_title": "§3.4 · Worked: rationalizing",
+   "section": "§3.4 · Worked: rationalizing",
+   "step_in_scene": 6,
+   "chip": "lim = 1/4",
+   "line": "فضل واحد على جذر y plus two زائد two. عوّض بـ two: واحد على أربعة. الـ limit ربع.",
+   "audio": "audio/step-072.wav",
+   "scene_audio": "audio/s10.mp3",
+   "duration_sec": 8.6,
+   "screen_katex": "\\dfrac{1}{2+2}=\\dfrac{1}{4}",
+   "animation": "The value resolves to 1/4.",
+   "visible_blocks": [
+    "res"
+   ],
+   "start_sec": 62.68
+  },
+  {
+   "index": 73,
+   "scene": "s10",
+   "scene_title": "§3.4 · Worked: rationalizing",
+   "section": "§3.4 · Worked: rationalizing",
+   "step_in_scene": 7,
+   "chip": "what the denominator does",
+   "line": "وخليني أوريك المقام بيعمل إيه: المرافق بيضرب في التاني، الجذور بتروح، ويفضل الفرق بين اللي جوه الجذرين. في المثال التاني ده بيطلع x تربيع plus four x، وفيه x مشترك نقسم عليه.",
+   "audio": "audio/step-073.wav",
+   "scene_audio": "audio/s10.mp3",
+   "duration_sec": 16.8,
+   "screen_katex": "\\left(2x^{2}+x+1\\right)-\\left(x^{2}-3x+1\\right)=x^{2}+4x=x(x+4)",
+   "animation": "The denominator of the second example expands and the common x is boxed before the division.",
+   "visible_blocks": [
+    "res",
+    "den2"
+   ],
+   "start_sec": 71.28
+  },
+  {
+   "index": 74,
+   "scene": "s10",
+   "scene_title": "§3.4 · Worked: rationalizing",
+   "section": "§3.4 · Worked: rationalizing",
+   "step_in_scene": 8,
+   "chip": "and with two roots",
+   "line": "ونفس الحركة بالظبط مع فرق جذرين في المقام: مثال الكتاب، two x على جذرين، عند صفر. المرافق بيطلع المقام x تربيع plus four x، نقسم على x، ويبقى الـ limit واحد.",
+   "audio": "audio/step-074.wav",
+   "scene_audio": "audio/s10.mp3",
+   "duration_sec": 14.52,
+   "screen_katex": "\\lim_{x\\to 0}\\dfrac{2x}{\\sqrt{2x^{2}+x+1}-\\sqrt{x^{2}-3x+1}}=1",
+   "animation": "The second example lands under it, the two roots in the denominator bracketed, and the answer 1 settles.",
+   "visible_blocks": [
+    "den2",
+    "ex2"
+   ],
+   "start_sec": 88.08
+  },
+  {
+   "index": 75,
+   "scene": "s11",
+   "scene_title": "§3.4 · Worked: complex fractions",
+   "section": "§3.4 · Worked: complex fractions",
+   "step_in_scene": 1,
+   "chip": "worked · fractions",
+   "line": "الأداة التانية، الكسور المركّبة: كسر جوه كسر. المثال: واحد على x، minus واحد على تلاتة، والكل على x minus تلاتة، عند تلاتة.",
+   "audio": "audio/step-075.wav",
+   "scene_audio": "audio/s11.mp3",
+   "duration_sec": 12.36,
+   "screen_katex": "\\lim_{x\\to 3}\\dfrac{\\dfrac{1}{x}-\\dfrac{1}{3}}{x-3}",
+   "animation": "The complex fraction writes itself, the two small fractions stacked inside it.",
+   "visible_blocks": [
+    "ex"
+   ],
+   "start_sec": 0.0
+  },
+  {
+   "index": 76,
+   "scene": "s11",
+   "scene_title": "§3.4 · Worked: complex fractions",
+   "section": "§3.4 · Worked: complex fractions",
+   "step_in_scene": 2,
+   "chip": "0/0",
+   "line": "عوّض بـ تلاتة: ثلث ناقص ثلث، صفر، وعلى صفر. صفر على صفر. المشكلة إن عندك كسرين صغيرين جوه الكسر الكبير.",
+   "audio": "audio/step-076.wav",
+   "scene_audio": "audio/s11.mp3",
+   "duration_sec": 12.32,
+   "screen_katex": "\\dfrac{\\dfrac{1}{3}-\\dfrac{1}{3}}{0}=\\dfrac{0}{0}",
+   "animation": "The substitution lands as 0/0.",
+   "visible_blocks": [
+    "sub"
+   ],
+   "start_sec": 12.36
+  },
+  {
+   "index": 77,
+   "scene": "s11",
+   "scene_title": "§3.4 · Worked: complex fractions",
+   "section": "§3.4 · Worked: complex fractions",
+   "step_in_scene": 3,
+   "chip": "common denominator",
+   "line": "أول خطوة: وحّد المقامات فوق. واحد على x ناقص واحد على تلاتة، يساوي تلاتة ناقص x، على تلاتة x.",
+   "audio": "audio/step-077.wav",
+   "scene_audio": "audio/s11.mp3",
+   "duration_sec": 10.4,
+   "screen_katex": "\\dfrac{1}{x}-\\dfrac{1}{3}=\\dfrac{3-x}{3x}",
+   "animation": "The two fractions are brought to a common denominator, 3x, and merge into one.",
+   "visible_blocks": [
+    "flat"
+   ],
+   "start_sec": 24.68
+  },
+  {
+   "index": 78,
+   "scene": "s11",
+   "scene_title": "§3.4 · Worked: complex fractions",
+   "section": "§3.4 · Worked: complex fractions",
+   "step_in_scene": 4,
+   "chip": "flip and cancel",
+   "line": "دلوقتي اقسم على x minus تلاتة: يبقى تلاتة ناقص x، على تلاتة x في x minus تلاتة. وخد بالك: تلاتة ناقص x هو نفسه minus x minus تلاتة، فالإشارة تطلع بره وتختصر.",
+   "audio": "audio/step-078.wav",
+   "scene_audio": "audio/s11.mp3",
+   "duration_sec": 15.64,
+   "screen_katex": "\\dfrac{\\dfrac{3-x}{3x}}{x-3}=\\dfrac{3-x}{3x(x-3)}=-\\dfrac{1}{3x}",
+   "animation": "The division by x − 3 is carried out and the common factor cancels.",
+   "visible_blocks": [
+    "div"
+   ],
+   "start_sec": 35.08
+  },
+  {
+   "index": 79,
+   "scene": "s11",
+   "scene_title": "§3.4 · Worked: complex fractions",
+   "section": "§3.4 · Worked: complex fractions",
+   "step_in_scene": 5,
+   "chip": "the sign flip",
+   "line": "وخد بالك من الحتة دي، لأنها بتوقّع ناس كتير: تلاتة ناقص x هو نفسه minus، في x minus تلاتة. الإشارة السالبة بتطلع بره الكسر، وبعدها الـ x minus تلاتة يختصر عادي.",
+   "audio": "audio/step-079.wav",
+   "scene_audio": "audio/s11.mp3",
+   "duration_sec": 14.68,
+   "screen_katex": "3-x=-(x-3)\\;\\Longrightarrow\\;\\dfrac{3-x}{3x(x-3)}=-\\dfrac{1}{3x}",
+   "animation": "The negative sign lifts out of the fraction, the factor cancels, and the minus is left standing in front.",
+   "visible_blocks": [
+    "sign"
+   ],
+   "start_sec": 50.72
+  },
+  {
+   "index": 80,
+   "scene": "s11",
+   "scene_title": "§3.4 · Worked: complex fractions",
+   "section": "§3.4 · Worked: complex fractions",
+   "step_in_scene": 6,
+   "chip": "lim = −1/9",
+   "line": "فضل minus واحد على تلاتة x. عوّض بـ تلاتة: minus واحد على تسعة.",
+   "audio": "audio/step-080.wav",
+   "scene_audio": "audio/s11.mp3",
+   "duration_sec": 8.24,
+   "screen_katex": "\\lim_{x\\to 3}-\\dfrac{1}{3x}=-\\dfrac{1}{9}",
+   "animation": "The value resolves to −1/9.",
+   "visible_blocks": [
+    "sign",
+    "res"
+   ],
+   "start_sec": 65.4
+  },
+  {
+   "index": 81,
+   "scene": "s11",
+   "scene_title": "§3.4 · Worked: complex fractions",
+   "section": "§3.4 · Worked: complex fractions",
+   "step_in_scene": 7,
+   "chip": "the h example",
+   "line": "ونفس الفكرة في مثال الكتاب التاني: h minus five الكل تربيع، minus خمسة وعشرين، على h. افكّ التربيع، الـ 25 تروح مع الـ 25، يبقى h تربيع minus ten h، اقسم على h، يبقى h minus ten، وعند صفر تساوي minus ten.",
+   "audio": "audio/step-081.wav",
+   "scene_audio": "audio/s11.mp3",
+   "duration_sec": 20.8,
+   "screen_katex": "\\lim_{h\\to 0}\\dfrac{(h-5)^{2}-25}{h}=\\lim_{h\\to 0}\\dfrac{h^{2}-10h}{h}=h-10\\to -10",
+   "animation": "The second example lands and runs through to −10.",
+   "visible_blocks": [
+    "sign",
+    "ex2"
+   ],
+   "start_sec": 73.64
+  },
+  {
+   "index": 82,
+   "scene": "s12",
+   "scene_title": "§3.4 · Worked: absolute value",
+   "section": "§3.4 · Worked: absolute value",
+   "step_in_scene": 1,
+   "chip": "two functions in one",
+   "line": "الأداة الخامسة: الـ absolute value. وأول حاجة تحطها في دماغك: الـ absolute مش دالة واحدة، ده دالتين في دالة، حسب إشارة اللي جواه.",
+   "audio": "audio/step-082.wav",
+   "scene_audio": "audio/s12.mp3",
+   "duration_sec": 10.56,
+   "screen_katex": "|a|=\\begin{cases}a, & a\\ge 0\\\\ -a, & a<0\\end{cases}",
+   "animation": "The definition of the absolute value writes itself as a two-case bracket.",
+   "visible_blocks": [
+    "def"
+   ],
+   "start_sec": 0.0
+  },
+  {
+   "index": 83,
+   "scene": "s12",
+   "scene_title": "§3.4 · Worked: absolute value",
+   "section": "§3.4 · Worked: absolute value",
+   "step_in_scene": 2,
+   "chip": "worked",
+   "line": "المثال: الـ limit بتاع absolute value بتاع x، على x، لما x تقرّب من صفر. عوّض بصفر: صفر على صفر. بس هنا التعويض مش هيوصلك لحاجة، لازم تفصل الناحيتين.",
+   "audio": "audio/step-083.wav",
+   "scene_audio": "audio/s12.mp3",
+   "duration_sec": 16.84,
+   "screen_katex": "\\lim_{x\\to 0}\\dfrac{|x|}{x}",
+   "animation": "The example lands and 0/0 shows under it.",
+   "visible_blocks": [
+    "ex"
+   ],
+   "start_sec": 10.56
+  },
+  {
+   "index": 84,
+   "scene": "s12",
+   "scene_title": "§3.4 · Worked: absolute value",
+   "section": "§3.4 · Worked: absolute value",
+   "step_in_scene": 3,
+   "chip": "left = −1",
+   "line": "من الشمال، x سالبة، فـ absolute بتاع x يساوي minus x. يبقى minus x على x، يساوي minus واحد. ثابتة على الناحية كلها.",
+   "audio": "audio/step-084.wav",
+   "scene_audio": "audio/s12.mp3",
+   "duration_sec": 12.08,
+   "screen_katex": "\\lim_{x\\to 0^{-}}\\dfrac{|x|}{x}=\\dfrac{-x}{x}=-1",
+   "animation": "The left side is read: |x| becomes −x and the fraction collapses to −1.",
+   "visible_blocks": [
+    "left"
+   ],
+   "start_sec": 27.4
+  },
+  {
+   "index": 85,
+   "scene": "s12",
+   "scene_title": "§3.4 · Worked: absolute value",
+   "section": "§3.4 · Worked: absolute value",
+   "step_in_scene": 4,
+   "chip": "right = +1",
+   "line": "ومن اليمين، x موجبة، فـ absolute بتاع x يساوي x. يبقى x على x، يساوي plus واحد.",
+   "audio": "audio/step-085.wav",
+   "scene_audio": "audio/s12.mp3",
+   "duration_sec": 9.56,
+   "screen_katex": "\\lim_{x\\to 0^{+}}\\dfrac{|x|}{x}=\\dfrac{x}{x}=+1",
+   "animation": "The right side is read: |x| becomes x and the fraction collapses to +1.",
+   "visible_blocks": [
+    "right"
+   ],
+   "start_sec": 39.48
+  },
+  {
+   "index": 86,
+   "scene": "s12",
+   "scene_title": "§3.4 · Worked: absolute value",
+   "section": "§3.4 · Worked: absolute value",
+   "step_in_scene": 5,
+   "chip": "no limit",
+   "line": "الناحيتين مش متساويين، يبقى الـ limit عند صفر مش موجود. وده مش غلط في الحساب، ده الـ absolute نفسه بيقسّم الدالة نصين.",
+   "audio": "audio/step-086.wav",
+   "scene_audio": "audio/s12.mp3",
+   "duration_sec": 10.12,
+   "screen_katex": "\\lim_{x\\to 0}\\dfrac{|x|}{x}\\;\\text{does not exist}",
+   "animation": "The verdict lands: the limit does not exist.",
+   "visible_blocks": [
+    "dne"
+   ],
+   "start_sec": 49.04
+  },
+  {
+   "index": 87,
+   "scene": "s12",
+   "scene_title": "§3.4 · Worked: absolute value",
+   "section": "§3.4 · Worked: absolute value",
+   "step_in_scene": 6,
+   "chip": "the picture",
+   "line": "وعلى الرسم: خطين أفقيين، واحد فوق عند واحد وواحد تحت عند minus واحد، والنقطة عند صفر فاضية في الاتنين.",
+   "audio": "audio/step-087.wav",
+   "scene_audio": "audio/s12.mp3",
+   "duration_sec": 9.96,
+   "screen_katex": "\\dfrac{|x|}{x}",
+   "animation": "The two horizontal branches draw with their open circles, arrows coming in from both ends.",
+   "visible_blocks": [
+    "gr"
+   ],
+   "start_sec": 59.16
+  },
+  {
+   "index": 88,
+   "scene": "s12",
+   "scene_title": "§3.4 · Worked: absolute value",
+   "section": "§3.4 · Worked: absolute value",
+   "step_in_scene": 7,
+   "chip": "the rule",
+   "line": "فالقاعدة: أي absolute value في المسألة، افتح الناحيتين من الأول. ولو طلعوا نفس الرقم، الـ limit موجود. ولو مختلفين، مش موجود.",
+   "audio": "audio/step-088.wav",
+   "scene_audio": "audio/s12.mp3",
+   "duration_sec": 10.8,
+   "screen_katex": "\\text{absolute value }\\Longrightarrow\\text{always split into two sides}",
+   "animation": "The rule lands at the bottom and pulses.",
+   "visible_blocks": [
+    "rule"
+   ],
+   "start_sec": 69.12
+  },
+  {
+   "index": 89,
+   "scene": "s13",
+   "scene_title": "§3.5 · Special limits",
+   "section": "§3.5 · Special limits",
+   "step_in_scene": 1,
+   "chip": "the list",
+   "line": "فيه شوية limits في الكتاب، بيتقال إنها محفوظة، وبيتبنى عليها مسائل كتير. خليني أعدّها لك بالترتيب.",
+   "audio": "audio/step-089.wav",
+   "scene_audio": "audio/s13.mp3",
+   "duration_sec": 7.96,
+   "screen_katex": "\\lim_{x\\to 0}\\dfrac{\\sin x}{x}=1,\\qquad \\lim_{x\\to 0}\\dfrac{\\tan x}{x}=1",
+   "animation": "The list header lands on an empty board.",
+   "visible_blocks": [
+    "s1"
+   ],
+   "start_sec": 0.0
+  },
+  {
+   "index": 90,
+   "scene": "s13",
+   "scene_title": "§3.5 · Special limits",
+   "section": "§3.5 · Special limits",
+   "step_in_scene": 2,
+   "chip": "sin x / x = 1",
+   "line": "الأولى، وأشهر واحدة في التفاضل كله: الـ limit بتاع sin x على x، لما x تقرّب من صفر، يساوي واحد. مش صفر، واحد.",
+   "audio": "audio/step-090.wav",
+   "scene_audio": "audio/s13.mp3",
+   "duration_sec": 10.76,
+   "screen_katex": "\\lim_{x\\to 0}\\dfrac{\\sin x}{x}=1,\\qquad \\lim_{x\\to 0}\\dfrac{\\tan x}{x}=1",
+   "animation": "The sine limit writes itself, the fraction drawn large.",
+   "visible_blocks": [
+    "s1"
+   ],
+   "start_sec": 7.96
+  },
+  {
+   "index": 91,
+   "scene": "s13",
+   "scene_title": "§3.5 · Special limits",
+   "section": "§3.5 · Special limits",
+   "step_in_scene": 3,
+   "chip": "tan x / x = 1",
+   "line": "ومعاها نفس الحكاية بالـ tan: tan x على x، عند صفر، يساوي واحد برضه.",
+   "audio": "audio/step-091.wav",
+   "scene_audio": "audio/s13.mp3",
+   "duration_sec": 7.6,
+   "screen_katex": "\\lim_{x\\to 0}\\dfrac{\\sin x}{x}=1,\\qquad \\lim_{x\\to 0}\\dfrac{\\tan x}{x}=1",
+   "animation": "The tangent limit lands beside it, matching the first.",
+   "visible_blocks": [
+    "s1"
+   ],
+   "start_sec": 18.72
+  },
+  {
+   "index": 92,
+   "scene": "s13",
+   "scene_title": "§3.5 · Special limits",
+   "section": "§3.5 · Special limits",
+   "step_in_scene": 4,
+   "chip": "the power rule",
+   "line": "التانية، وهي اللي بتحل مسائل كتير بسرعة: x أس n ناقص a أس n، على x أس m ناقص a أس m، عند a، يساوي n على m، في a أس n minus m.",
+   "audio": "audio/step-092.wav",
+   "scene_audio": "audio/s13.mp3",
+   "duration_sec": 17.16,
+   "screen_katex": "\\lim_{x\\to a}\\dfrac{x^{n}-a^{n}}{x^{m}-a^{m}}=\\dfrac{n}{m}\\,a^{\\,n-m}",
+   "animation": "The power rule writes itself, the exponents drawn in place.",
+   "visible_blocks": [
+    "s2"
+   ],
+   "start_sec": 26.32
+  },
+  {
+   "index": 93,
+   "scene": "s13",
+   "scene_title": "§3.5 · Special limits",
+   "section": "§3.5 · Special limits",
+   "step_in_scene": 5,
+   "chip": "(1−cos x)/x = 0",
+   "line": "والتالتة: واحد ناقص cos x، على x، عند صفر، يساوي صفر. لاحظ الفرق: sin بيدي واحد، وواحد ناقص cos بيدي صفر.",
+   "audio": "audio/step-093.wav",
+   "scene_audio": "audio/s13.mp3",
+   "duration_sec": 13.12,
+   "screen_katex": "\\lim_{x\\to 0}\\dfrac{1-\\cos x}{x}=0",
+   "animation": "The 1 − cos limit lands, the zero highlighted.",
+   "visible_blocks": [
+    "s3"
+   ],
+   "start_sec": 43.48
+  },
+  {
+   "index": 94,
+   "scene": "s13",
+   "scene_title": "§3.5 · Special limits",
+   "section": "§3.5 · Special limits",
+   "step_in_scene": 6,
+   "chip": "the picture",
+   "line": "وعلى الرسم: الـ sin x على x بيقرّب من واحد، بس عند صفر نفسها فيه hole. الـ limit واحد، والقيمة مش موجودة.",
+   "audio": "audio/step-094.wav",
+   "scene_audio": "audio/s13.mp3",
+   "duration_sec": 10.84,
+   "screen_katex": "\\dfrac{\\sin x}{x}",
+   "animation": "The sine curve draws, the hole at (0,1) punched out, and the curve flattens toward it from both sides.",
+   "visible_blocks": [
+    "gr"
+   ],
+   "start_sec": 56.6
+  },
+  {
+   "index": 95,
+   "scene": "s13",
+   "scene_title": "§3.5 · Special limits",
+   "section": "§3.5 · Special limits",
+   "step_in_scene": 7,
+   "chip": "worked · (1−cos x)/x",
+   "line": "ومثال على التالتة، لأنها اللي بتتلخبط: واحد ناقص cos x على x، عند صفر. اضرب فوق وتحت في واحد plus cos x. فوق يبقى sin تربيع، وتحت x في واحد plus cos.",
+   "audio": "audio/step-095.wav",
+   "scene_audio": "audio/s13.mp3",
+   "duration_sec": 16.44,
+   "screen_katex": "\\dfrac{1-\\cos x}{x}\\cdot\\dfrac{1+\\cos x}{1+\\cos x}=\\dfrac{\\sin^{2}x}{x(1+\\cos x)}=\\dfrac{\\sin x}{x}\\cdot\\dfrac{\\sin x}{1+\\cos x}\\to 0",
+   "animation": "The conjugate is multiplied in, the square collapses to sin², the two factors split, and the standard limit is read off.",
+   "visible_blocks": [
+    "ex0"
+   ],
+   "start_sec": 67.44
+  },
+  {
+   "index": 96,
+   "scene": "s13",
+   "scene_title": "§3.5 · Special limits",
+   "section": "§3.5 · Special limits",
+   "step_in_scene": 8,
+   "chip": "worked · sin 5x/x",
+   "line": "مثال على الأولى: sin خمسة x على x. اضرب واقسم على خمسة، يبقى خمسة في sin خمسة x على خمسة x، والكسر اللي جوه بيساوي واحد، يبقى الناتج خمسة.",
+   "audio": "audio/step-096.wav",
+   "scene_audio": "audio/s13.mp3",
+   "duration_sec": 15.12,
+   "screen_katex": "\\lim_{x\\to 0}\\dfrac{\\sin 5x}{x}=5\\cdot\\dfrac{\\sin 5x}{5x}=5\\cdot 1=5",
+   "animation": "The sin 5x example writes itself and resolves to 5, the inner fraction cancelling to 1.",
+   "visible_blocks": [
+    "ex0",
+    "ex1"
+   ],
+   "start_sec": 83.88
+  },
+  {
+   "index": 97,
+   "scene": "s13",
+   "scene_title": "§3.5 · Special limits",
+   "section": "§3.5 · Special limits",
+   "step_in_scene": 9,
+   "chip": "worked · the power rule",
+   "line": "ومثال على التانية: x تكعيب ناقص تمنية، على x تربيع ناقص أربعة، عند two. هنا n يساوي تلاتة و m يساوي two، يبقى تلاتة على two في two أس واحد، يساوي تلاتة.",
+   "audio": "audio/step-097.wav",
+   "scene_audio": "audio/s13.mp3",
+   "duration_sec": 17.16,
+   "screen_katex": "\\lim_{x\\to 2}\\dfrac{x^{3}-8}{x^{2}-4}=\\dfrac{3}{2}\\cdot 2^{\\,3-2}=3",
+   "animation": "The power-rule example lands and gives 3.",
+   "visible_blocks": [
+    "ex0",
+    "ex2"
+   ],
+   "start_sec": 99.0
+  },
+  {
+   "index": 98,
+   "scene": "s13",
+   "scene_title": "§3.5 · Special limits",
+   "section": "§3.5 · Special limits",
+   "step_in_scene": 10,
+   "chip": "same answer by factoring",
+   "line": "ونفس الإجابة بالتحليل، لو مش فاكر القانون: فوق فرق تكعيبين، تحت فرق مربعين، الاتنين فيهم x minus two، يختصروا، ويفضل 12 على أربعة، يساوي تلاتة.",
+   "audio": "audio/step-098.wav",
+   "scene_audio": "audio/s13.mp3",
+   "duration_sec": 16.04,
+   "screen_katex": "\\dfrac{x^{3}-8}{x^{2}-4}=\\dfrac{(x-2)(x^{2}+2x+4)}{(x-2)(x+2)}=\\dfrac{12}{4}=3",
+   "animation": "The same limit is redone by factoring and lands on 3 again, both answers held side by side.",
+   "visible_blocks": [
+    "ex0",
+    "ex3"
+   ],
+   "start_sec": 116.16
+  },
+  {
+   "index": 99,
+   "scene": "s14",
+   "scene_title": "§5.2 · Continuity at a point",
+   "section": "§5.2 · Continuity",
+   "step_in_scene": 1,
+   "chip": "continuous = one stroke",
+   "line": "دلوقتي آخر حتة في الفصل: الـ continuity. الفكرة بسيطة: الدالة متصلة لو تقدر ترسمها من غير ما ترفع القلم من على الورق.",
+   "audio": "audio/step-099.wav",
+   "scene_audio": "audio/s14.mp3",
+   "duration_sec": 9.24,
+   "screen_katex": "\\text{three conditions}",
+   "animation": "The board clears for the definition, the three conditions held back.",
+   "visible_blocks": [],
+   "start_sec": 0.0
+  },
+  {
+   "index": 100,
+   "scene": "s14",
+   "scene_title": "§5.2 · Continuity at a point",
+   "section": "§5.2 · Continuity",
+   "step_in_scene": 2,
+   "chip": "1 · f(a) exists",
+   "line": "بس التعريف الرياضي مش رسمة، ده تلات شروط بالترتيب. الشرط الأول: f عند a موجودة، يعني فيه قيمة للدالة عند النقطة.",
+   "audio": "audio/step-100.wav",
+   "scene_audio": "audio/s14.mp3",
+   "duration_sec": 10.72,
+   "screen_katex": "\\text{1. }f(a)\\text{ is defined}",
+   "animation": "The first condition lands and pulses.",
+   "visible_blocks": [
+    "c1"
+   ],
+   "start_sec": 9.24
+  },
+  {
+   "index": 101,
+   "scene": "s14",
+   "scene_title": "§5.2 · Continuity at a point",
+   "section": "§5.2 · Continuity",
+   "step_in_scene": 3,
+   "chip": "2 · the limit exists",
+   "line": "الشرط التاني: الـ limit موجود عند a. يعني الناحيتين موجودين ومتساويين، زي ما عملنا في المشهد بتاع القفزة.",
+   "audio": "audio/step-101.wav",
+   "scene_audio": "audio/s14.mp3",
+   "duration_sec": 8.48,
+   "screen_katex": "\\text{2. }\\lim_{x\\to a}f(x)\\text{ exists}",
+   "animation": "The second condition lands underneath.",
+   "visible_blocks": [
+    "c2"
+   ],
+   "start_sec": 19.96
+  },
+  {
+   "index": 102,
+   "scene": "s14",
+   "scene_title": "§5.2 · Continuity at a point",
+   "section": "§5.2 · Continuity",
+   "step_in_scene": 4,
+   "chip": "3 · they are equal",
+   "line": "الشرط التالت، وهو اللي بيجمعهم: الـ limit يساوي قيمة الدالة. الاتنين نفس الرقم. لو اختلفوا ولو برقم صغير، الدالة مش متصلة.",
+   "audio": "audio/step-102.wav",
+   "scene_audio": "audio/s14.mp3",
+   "duration_sec": 11.32,
+   "screen_katex": "\\text{3. }\\lim_{x\\to a}f(x)=f(a)",
+   "animation": "The third condition lands and the equality sign is highlighted.",
+   "visible_blocks": [
+    "c3"
+   ],
+   "start_sec": 28.44
+  },
+  {
+   "index": 103,
+   "scene": "s14",
+   "scene_title": "§5.2 · Continuity at a point",
+   "section": "§5.2 · Continuity",
+   "step_in_scene": 5,
+   "chip": "the whole definition",
+   "line": "والقاعدة دي بنكتبها في سطر واحد: الـ limit بتاع f لما x تقرّب من a، يساوي f عند a. ودي كل حكاية الـ continuity.",
+   "audio": "audio/step-103.wav",
+   "scene_audio": "audio/s14.mp3",
+   "duration_sec": 10.52,
+   "screen_katex": "f\\text{ is continuous at }a\\iff\\;\\lim_{x\\to a}f(x)=f(a)",
+   "animation": "The definition collapses the three into one line and holds.",
+   "visible_blocks": [
+    "def"
+   ],
+   "start_sec": 39.76
+  },
+  {
+   "index": 104,
+   "scene": "s14",
+   "scene_title": "§5.2 · Continuity at a point",
+   "section": "§5.2 · Continuity",
+   "step_in_scene": 6,
+   "chip": "which functions are safe",
+   "line": "وحاجة تريّحك في الامتحان: أي polynomial متصلة على كل الأعداد، وأي rational متصلة على الـ domain بتاعها. يعني متدورش على انكسار إلا عند الأرقام اللي بتصفّر المقام.",
+   "audio": "audio/step-104.wav",
+   "scene_audio": "audio/s14.mp3",
+   "duration_sec": 12.84,
+   "screen_katex": "\\text{polynomials: continuous on }\\mathbb{R}\\qquad \\text{rationals: continuous on their domain}",
+   "animation": "The two safe classes land side by side: polynomials everywhere, rationals on their domain.",
+   "visible_blocks": [
+    "poly"
+   ],
+   "start_sec": 50.28
+  },
+  {
+   "index": 105,
+   "scene": "s14",
+   "scene_title": "§5.2 · Continuity at a point",
+   "section": "§5.2 · Continuity",
+   "step_in_scene": 7,
+   "chip": "the example",
+   "line": "مثال من الكتاب: f of x يساوي x تربيع minus four على x minus two، عند x يساوي two. عوّض: صفر على صفر، يبقى f عند two مش موجودة.",
+   "audio": "audio/step-105.wav",
+   "scene_audio": "audio/s14.mp3",
+   "duration_sec": 14.96,
+   "screen_katex": "f(x)=\\dfrac{x^{2}-4}{x-2}\\;\\text{ at }\\;x=2",
+   "animation": "The example writes itself and the substitution lands as 0/0.",
+   "visible_blocks": [
+    "poly",
+    "ex"
+   ],
+   "start_sec": 63.12
+  },
+  {
+   "index": 106,
+   "scene": "s14",
+   "scene_title": "§5.2 · Continuity at a point",
+   "section": "§5.2 · Continuity",
+   "step_in_scene": 8,
+   "chip": "discontinuous",
+   "line": "الشرط الأول فشل على طول، يبقى الدالة discontinuous عند two، وخلاص. مش محتاج تكمل للشروط التانية، شرط واحد كفاية.",
+   "audio": "audio/step-106.wav",
+   "scene_audio": "audio/s14.mp3",
+   "duration_sec": 10.4,
+   "screen_katex": "f(2)=\\dfrac{0}{0}\\;\\text{undefined}\\;\\Longrightarrow\\;\\text{discontinuous}",
+   "animation": "The verdict lands: discontinuous, because f(2) is undefined.",
+   "visible_blocks": [
+    "poly",
+    "why"
+   ],
+   "start_sec": 78.08
+  },
+  {
+   "index": 107,
+   "scene": "s14",
+   "scene_title": "§5.2 · Continuity at a point",
+   "section": "§5.2 · Continuity",
+   "step_in_scene": 9,
+   "chip": "removable",
+   "line": "بس خد بالك من حاجة حلوة: الـ limit موجود، ويساوي four. فلو عرّفنا f عند two تساوي أربعة، الدالة تبقى متصلة. وده اسمه discontinuity قابلة للإصلاح، يعني removable، وأصلها هو الـ hole.",
+   "audio": "audio/step-107.wav",
+   "scene_audio": "audio/s14.mp3",
+   "duration_sec": 19.04,
+   "screen_katex": "\\text{define }f(2)=4\\;\\Longrightarrow\\;\\text{continuous (removable)}",
+   "animation": "The graph draws with the hole at (2,4), then the repair line lands: define f(2) = 4 and the hole fills in.",
+   "visible_blocks": [
+    "poly",
+    "gr",
+    "fix"
+   ],
+   "start_sec": 88.48
+  },
+  {
+   "index": 108,
+   "scene": "s15",
+   "scene_title": "§5.2 · The three kinds of break",
+   "section": "§5.2 · The three kinds of break",
+   "step_in_scene": 1,
+   "chip": "three breaks",
+   "line": "الدالة ممكن تنكسر بتلات طرق مختلفة، وكل طريقة ليها اسم وعلاج. والرسمة هي اللي بتقولك أي نوع قدامك.",
+   "audio": "audio/step-108.wav",
+   "scene_audio": "audio/s15.mp3",
+   "duration_sec": 8.16,
+   "screen_katex": "\\text{three ways a graph breaks}",
+   "animation": "Three empty frames are laid out side by side, one for each kind of break.",
+   "visible_blocks": [
+    "gr1"
+   ],
+   "start_sec": 0.0
+  },
+  {
+   "index": 109,
+   "scene": "s15",
+   "scene_title": "§5.2 · The three kinds of break",
+   "section": "§5.2 · The three kinds of break",
+   "step_in_scene": 2,
+   "chip": "hole",
+   "line": "الأول: الـ hole. الـ limit موجود، بس قيمة الدالة عند النقطة ناقصة. زي اللي شفناه: خط ماشي، وفيه دايرة فاضية. وده removable، بنسدّه بقيمة واحدة.",
+   "audio": "audio/step-109.wav",
+   "scene_audio": "audio/s15.mp3",
+   "duration_sec": 12.24,
+   "screen_katex": "\\text{hole: }\\lim\\text{ exists, }f(a)\\text{ missing}\\;\\Longrightarrow\\;\\text{removable}",
+   "animation": "The hole frame fills first: a line with an open circle, and the removable label lands.",
+   "visible_blocks": [
+    "gr1",
+    "k1"
+   ],
+   "start_sec": 8.16
+  },
+  {
+   "index": 110,
+   "scene": "s15",
+   "scene_title": "§5.2 · The three kinds of break",
+   "section": "§5.2 · The three kinds of break",
+   "step_in_scene": 3,
+   "chip": "jump",
+   "line": "التاني: الـ jump. الناحية الشمال ليها قيمة، واليمين ليها قيمة تانية. الـ limit نفسه مش موجود، فمهما عرّفت f عند النقطة، مش هتسدّ الفرق.",
+   "audio": "audio/step-110.wav",
+   "scene_audio": "audio/s15.mp3",
+   "duration_sec": 11.68,
+   "screen_katex": "\\text{jump: }\\lim^{-}\\neq\\lim^{+}\\;\\Longrightarrow\\;\\text{not removable}",
+   "animation": "The middle frame fills: two branches with a gap, the jump labelled as not removable.",
+   "visible_blocks": [
+    "gr2",
+    "k2"
+   ],
+   "start_sec": 20.4
+  },
+  {
+   "index": 111,
+   "scene": "s15",
+   "scene_title": "§5.2 · The three kinds of break",
+   "section": "§5.2 · The three kinds of break",
+   "step_in_scene": 4,
+   "chip": "asymptote",
+   "line": "والتالت: الـ vertical asymptote. القيم بتكبر وتكبر، من ناحية لـ plus infinity ومن ناحية لـ minus infinity، والخط بيقرب من راسي ومش بيلمسه.",
+   "audio": "audio/step-111.wav",
+   "scene_audio": "audio/s15.mp3",
+   "duration_sec": 13.28,
+   "screen_katex": "\\text{asymptote: }|f(x)|\\to\\infty\\;\\Longrightarrow\\;\\text{not removable}",
+   "animation": "The right frame fills: a curve rising to a dashed vertical asymptote, the label landing.",
+   "visible_blocks": [
+    "gr3",
+    "k3"
+   ],
+   "start_sec": 32.08
+  },
+  {
+   "index": 112,
+   "scene": "s15",
+   "scene_title": "§5.2 · The three kinds of break",
+   "section": "§5.2 · The three kinds of break",
+   "step_in_scene": 5,
+   "chip": "the checklist",
+   "line": "وفي الامتحان، عندك تلات أسئلة تسألهم بالترتيب: f عند a موجودة؟ الناحيتين متساويين؟ الـ limit يساوي f عند a؟",
+   "audio": "audio/step-112.wav",
+   "scene_audio": "audio/s15.mp3",
+   "duration_sec": 10.8,
+   "screen_katex": "f(a)\\;?\\qquad \\lim^{-}=\\lim^{+}\\,?\\qquad \\lim=f(a)\\,?",
+   "animation": "The three frames clear and the checklist lands, three questions in a row.",
+   "visible_blocks": [
+    "chk"
+   ],
+   "start_sec": 45.36
+  },
+  {
+   "index": 113,
+   "scene": "s15",
+   "scene_title": "§5.2 · The three kinds of break",
+   "section": "§5.2 · The three kinds of break",
+   "step_in_scene": 6,
+   "chip": "continuous or not",
+   "line": "لو التلاتة إجابتهم أيوه، الدالة متصلة. ولو واحدة لأ، متصلة لأ، وبنقول أي نوع الانكسار بالضبط، وده اللي بيديك الدرجة الكاملة.",
+   "audio": "audio/step-113.wav",
+   "scene_audio": "audio/s15.mp3",
+   "duration_sec": 10.88,
+   "screen_katex": "f(a)\\;?\\qquad \\lim^{-}=\\lim^{+}\\,?\\qquad \\lim=f(a)\\,?",
+   "animation": "The checklist pulses once as the verdict rule is spoken.",
+   "visible_blocks": [
+    "chk"
+   ],
+   "start_sec": 56.16
+  },
+  {
+   "index": 114,
+   "scene": "s15",
+   "scene_title": "§5.2 · The three kinds of break",
+   "section": "§5.2 · The three kinds of break",
+   "step_in_scene": 7,
+   "chip": "how to answer it",
+   "line": "ولو جالك سؤال: هل الدالة متصلة عند a؟ إجابتك تلات سطور: f عند a موجودة وتساوي كام، والـ limit موجود ويساوي كام، والاتنين متساويين ولا لأ. وبعدها سطر واحد: متصلة، أو لأ ونوع الانكسار إيه.",
+   "audio": "audio/step-114.wav",
+   "scene_audio": "audio/s15.mp3",
+   "duration_sec": 17.12,
+   "screen_katex": "f(a)=\\square,\\qquad \\lim_{x\\to a}f(x)=\\square,\\qquad \\text{equal?}",
+   "animation": "A three-line answer template lands, each blank filling in as it is named.",
+   "visible_blocks": [
+    "ans"
+   ],
+   "start_sec": 67.04
+  },
+  {
+   "index": 115,
+   "scene": "s15",
+   "scene_title": "§5.2 · The three kinds of break",
+   "section": "§5.2 · The three kinds of break",
+   "step_in_scene": 8,
+   "chip": "chapter done",
+   "line": "وكده Chapter Three خلص: الـ limits من الاتجاهين، والقوانين، والخمس أدوات، والـ continuity. والفصل اللي جاي هو الـ derivative، وكل حاجة اتعلمتها النهاردة هتستخدمها هناك حرفياً.",
+   "audio": "audio/step-115.wav",
+   "scene_audio": "audio/s15.mp3",
+   "duration_sec": 15.52,
+   "screen_katex": "\\text{Chapter 3}\\quad\\cdot\\quad\\text{done}",
+   "animation": "The closing card lands and holds.",
+   "visible_blocks": [
+    "ans",
+    "end"
+   ],
+   "start_sec": 84.16
+  }
+ ],
+ "scenes": [
+  {
+   "id": "s01",
+   "title": "§3.1 · What a limit is",
+   "title_ar": "إيه هو الـ limit",
+   "audio": "audio/s01.mp3",
+   "steps": 7
+  },
+  {
+   "id": "s02",
+   "title": "§3.1 · The hole in the graph",
+   "title_ar": "الـ hole في الرسم",
+   "audio": "audio/s02.mp3",
+   "steps": 7
+  },
+  {
+   "id": "s03",
+   "title": "§3.1 · One-sided limits",
+   "title_ar": "الـ one-sided limits",
+   "audio": "audio/s03.mp3",
+   "steps": 8
+  },
+  {
+   "id": "s04",
+   "title": "§3.2 · When the two sides agree",
+   "title_ar": "امتى الـ limit موجود",
+   "audio": "audio/s04.mp3",
+   "steps": 7
+  },
+  {
+   "id": "s05",
+   "title": "§3.3 · The limit laws",
+   "title_ar": "قوانين الـ limits",
+   "audio": "audio/s05.mp3",
+   "steps": 7
+  },
+  {
+   "id": "s06",
+   "title": "§3.3 · Direct substitution",
+   "title_ar": "الـ direct substitution",
+   "audio": "audio/s06.mp3",
+   "steps": 8
+  },
+  {
+   "id": "s07",
+   "title": "§3.4 · The toolbox",
+   "title_ar": "العدة بتاعة الصفر على صفر",
+   "audio": "audio/s07.mp3",
+   "steps": 8
+  },
+  {
+   "id": "s08",
+   "title": "§3.4 · Worked: factor and cancel",
+   "title_ar": "مثال بالتحليل",
+   "audio": "audio/s08.mp3",
+   "steps": 7
+  },
+  {
+   "id": "s09",
+   "title": "§3.4 · Worked: factor twice",
+   "title_ar": "مثال تاني بالتحليل",
+   "audio": "audio/s09.mp3",
+   "steps": 7
+  },
+  {
+   "id": "s10",
+   "title": "§3.4 · Worked: rationalizing",
+   "title_ar": "الـ rationalize",
+   "audio": "audio/s10.mp3",
+   "steps": 8
+  },
+  {
+   "id": "s11",
+   "title": "§3.4 · Worked: complex fractions",
+   "title_ar": "الكسور المركّبة",
+   "audio": "audio/s11.mp3",
+   "steps": 7
+  },
+  {
+   "id": "s12",
+   "title": "§3.4 · Worked: absolute value",
+   "title_ar": "الـ absolute value",
+   "audio": "audio/s12.mp3",
+   "steps": 7
+  },
+  {
+   "id": "s13",
+   "title": "§3.5 · Special limits",
+   "title_ar": "limits محفوظة",
+   "audio": "audio/s13.mp3",
+   "steps": 10
+  },
+  {
+   "id": "s14",
+   "title": "§5.2 · Continuity at a point",
+   "title_ar": "الـ continuity",
+   "audio": "audio/s14.mp3",
+   "steps": 9
+  },
+  {
+   "id": "s15",
+   "title": "§5.2 · The three kinds of break",
+   "title_ar": "أنواع الانكسار",
+   "audio": "audio/s15.mp3",
+   "steps": 8
+  }
+ ],
+ "step_count": 115,
+ "word_count": 2622,
+ "estimated_runtime_sec": 1249,
+ "total_sec": 1376.1,
+ "total_mmss": "22:56"
+}
