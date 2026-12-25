@@ -1,0 +1,2586 @@
+{
+ "count": 50,
+ "total_runtime_sec": 1079.48,
+ "problems": [
+  {
+   "index": 1,
+   "topic": "Limits by substitution",
+   "question": "Evaluate: $\\lim_{x\\to 2}\\left(3x^{2}-4x+1\\right)$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "b",
+     "katex": "3"
+    },
+    {
+     "key": "c",
+     "katex": "9"
+    },
+    {
+     "key": "d",
+     "katex": "5"
+    }
+   ],
+   "correct": "d",
+   "trap": "Students start factoring when nothing is wrong: substitution gives a number here, so stop.",
+   "figure": null,
+   "audio": "solutions/audio/problem-01.mp3",
+   "duration_sec": 18.64,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.84,
+     "katex": "\\lim_{x\\to 2}\\left(3x^{2}-4x+1\\right)",
+     "line": "أول سؤال في أي limit: هل التعويض المباشر بيدينا رقم؟ لو أيوه، خلاص، مفيش شغل."
+    },
+    {
+     "start": 6.84,
+     "dur": 5.24,
+     "katex": "3(2)^{2}-4(2)+1=12-8+1",
+     "line": "نعوّض بـ 2: 3 في 4 ناقص 8 زائد 1."
+    },
+    {
+     "start": 12.08,
+     "dur": 6.56,
+     "katex": "=5",
+     "line": "يساوي 5، ومفيش 0 على 0 ولا مشكلة. يبقى الـ limit هو 5، (d)."
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "topic": "Limits by substitution",
+   "question": "Evaluate: $\\lim_{x\\to -1}\\left(x^{3}+2x^{2}-5\\right)$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "b",
+     "katex": "4"
+    },
+    {
+     "key": "c",
+     "katex": "-8"
+    },
+    {
+     "key": "d",
+     "katex": "-4"
+    }
+   ],
+   "correct": "d",
+   "trap": "$(-1)^{3}=-1$ but $(-1)^{2}=+1$: the odd power keeps the minus, the even one drops it.",
+   "figure": null,
+   "audio": "solutions/audio/problem-02.mp3",
+   "duration_sec": 13.2,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 4.76,
+     "katex": "\\lim_{x\\to -1}\\left(x^{3}+2x^{2}-5\\right)",
+     "line": "تعويض مباشر تاني، بس الرقم سالب. خد بالك من التكعيب."
+    },
+    {
+     "start": 4.76,
+     "dur": 5.2,
+     "katex": "(-1)^{3}+2(-1)^{2}-5=-1+2-5",
+     "line": "minus 1 تكعيب = minus 1، وminus 1 تربيع = زائد 1."
+    },
+    {
+     "start": 9.96,
+     "dur": 3.24,
+     "katex": "=-4",
+     "line": "يساوي minus 4، (d)."
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "topic": "Limits by substitution",
+   "question": "Evaluate: $\\lim_{x\\to 0}\\dfrac{x^{2}-3x+7}{2x+1}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "0"
+    },
+    {
+     "key": "b",
+     "katex": "7"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{7}{2}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "$\\\\frac72$ comes from dividing by the coefficient of $x$ in the denominator: there is no division by 2 here.",
+   "figure": null,
+   "audio": "solutions/audio/problem-03.mp3",
+   "duration_sec": 17.16,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.32,
+     "katex": "\\lim_{x\\to 0}\\dfrac{x^{2}-3x+7}{2x+1}",
+     "line": "كسر، فنسأل الأول: المقام بيساوي صفر عند التعويض؟ لو لأ، نكمل عادي."
+    },
+    {
+     "start": 6.32,
+     "dur": 5.4,
+     "katex": "2(0)+1=1",
+     "line": "عند x = 0: المقام = 1، مش صفر. فالـ route آمن."
+    },
+    {
+     "start": 11.72,
+     "dur": 5.44,
+     "katex": "\\dfrac{7}{1}=7",
+     "line": "البسط = 7، يبقى الناتج 7 على 1 = 7، (b)."
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "topic": "Limits by substitution",
+   "question": "Evaluate: $\\lim_{x\\to 3}\\sqrt{x+6}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "9"
+    },
+    {
+     "key": "b",
+     "katex": "3"
+    },
+    {
+     "key": "c",
+     "katex": "\\sqrt{3}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "9 is the inside, not the limit: take the root after substituting.",
+   "figure": null,
+   "audio": "solutions/audio/problem-04.mp3",
+   "duration_sec": 16.92,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 5.48,
+     "katex": "\\lim_{x\\to 3}\\sqrt{x+6}",
+     "line": "جذر في السؤال. الـ route: نعوّض الأول، ولو اللي جوه موجب نكمل."
+    },
+    {
+     "start": 5.48,
+     "dur": 5.92,
+     "katex": "\\sqrt{3+6}=\\sqrt{9}",
+     "line": "عند x = 3: اللي جوه = 9، موجب، فالجذر معرّف."
+    },
+    {
+     "start": 11.4,
+     "dur": 5.52,
+     "katex": "=3",
+     "line": "الجذر = 3، (b). اللي يختار 9 يبقى نسي الجذر نفسه."
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "topic": "Limits by substitution",
+   "question": "Evaluate: $\\lim_{x\\to 1}\\dfrac{2x+1}{x^{2}+3}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{3}{4}"
+    },
+    {
+     "key": "b",
+     "katex": "1"
+    },
+    {
+     "key": "c",
+     "katex": "3"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "$3$ alone forgets the denominator is not 1.",
+   "figure": null,
+   "audio": "solutions/audio/problem-05.mp3",
+   "duration_sec": 14.64,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 4.44,
+     "katex": "\\lim_{x\\to 1}\\dfrac{2x+1}{x^{2}+3}",
+     "line": "كسر، فنفحص المقام عند x = 1."
+    },
+    {
+     "start": 4.44,
+     "dur": 5.2,
+     "katex": "1^{2}+3=4",
+     "line": "المقام = 1 + 3 = 4، مش صفر. آمن."
+    },
+    {
+     "start": 9.64,
+     "dur": 5.0,
+     "katex": "\\dfrac{3}{4}",
+     "line": "البسط = 2 + 1 = 3. يبقى 3 على 4، (a)."
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "topic": "Limits by substitution",
+   "question": "If $f(x)=3x-1$ for $x\\neq 2$ and $f(2)=10$, then $\\lim_{x\\to 2}f(x)=$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "b",
+     "katex": "10"
+    },
+    {
+     "key": "c",
+     "katex": "\\text{does not exist}"
+    },
+    {
+     "key": "d",
+     "katex": "5"
+    }
+   ],
+   "correct": "d",
+   "trap": "10 is the value of the function, not the limit: the limit ignores the point itself.",
+   "figure": null,
+   "audio": "solutions/audio/problem-06.mp3",
+   "duration_sec": 21.52,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.08,
+     "katex": "\\lim_{x\\to 2}f(x)",
+     "line": "السؤال بيلعب على حاجة واحدة: الـ limit بتبص على القيم القريبة، مش على قيمة الدالة عند النقطة."
+    },
+    {
+     "start": 7.08,
+     "dur": 7.08,
+     "katex": "3(2)-1=5",
+     "line": "قريب من 2، الدالة 3x ناقص 1، فالقيم بتقرب من 5."
+    },
+    {
+     "start": 14.16,
+     "dur": 5.12,
+     "katex": "f(2)=10\\ \\text{irrelevant}",
+     "line": "قيمة f عند 2 نفسها 10، لكن دي مش بتأثر في الـ limit."
+    },
+    {
+     "start": 19.28,
+     "dur": 2.24,
+     "katex": "\\lim_{x\\to 2}f(x)=5",
+     "line": "يبقى الـ limit 5، (d)."
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "topic": "Limits by factoring",
+   "question": "Evaluate: $\\lim_{x\\to 3}\\dfrac{x^{2}-9}{x-3}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "0"
+    },
+    {
+     "key": "b",
+     "katex": "6"
+    },
+    {
+     "key": "c",
+     "katex": "3"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "Answering 0 because the numerator is 0 at $x=3$: $\\\\frac00$ is not a value.",
+   "figure": null,
+   "audio": "solutions/audio/problem-07.mp3",
+   "duration_sec": 24.76,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.96,
+     "katex": "\\lim_{x\\to 3}\\dfrac{x^{2}-9}{x-3}\\to\\dfrac{0}{0}",
+     "line": "لو عوّضنا: صفر على صفر. الشكل ده indeterminate، وده إشارة إن فيه factor مشترك مخفي."
+    },
+    {
+     "start": 7.96,
+     "dur": 6.48,
+     "katex": "\\dfrac{(x-3)(x+3)}{x-3}",
+     "line": "نفك البسط: difference of two squares، (x − 3)(x + 3)."
+    },
+    {
+     "start": 14.44,
+     "dur": 6.32,
+     "katex": "=x+3",
+     "line": "نشيل (x − 3) بشرط x لا يساوي 3، وده مسموح لأن الـ limit مش عند النقطة."
+    },
+    {
+     "start": 20.76,
+     "dur": 4.0,
+     "katex": "=6",
+     "line": "نعوّض: 3 + 3 = 6، (b)."
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "topic": "Limits by factoring",
+   "question": "Evaluate: $\\lim_{x\\to -2}\\dfrac{x^{2}+3x+2}{x+2}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "-1"
+    },
+    {
+     "key": "b",
+     "katex": "1"
+    },
+    {
+     "key": "c",
+     "katex": "0"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "Answering 0 or 'does not exist': the factor cancels and the limit is a real number.",
+   "figure": null,
+   "audio": "solutions/audio/problem-08.mp3",
+   "duration_sec": 28.28,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 12.32,
+     "katex": "\\lim_{x\\to -2}\\dfrac{x^{2}+3x+2}{x+2}\\to\\dfrac{0}{0}",
+     "line": "نعوّض: البسط 4 ناقص 6 زائد 2 = 0، والمقام 0. يبقى صفر على صفر، ففيه factor مشترك."
+    },
+    {
+     "start": 12.32,
+     "dur": 8.16,
+     "katex": "\\dfrac{(x+1)(x+2)}{x+2}",
+     "line": "نفك البسط: رقمين ضربهم 2 ومجموعهم 3، يعني 2 و1: (x + 1)(x + 2)."
+    },
+    {
+     "start": 20.48,
+     "dur": 3.6,
+     "katex": "=x+1",
+     "line": "نشيل (x + 2): يفضل x + 1."
+    },
+    {
+     "start": 24.08,
+     "dur": 4.2,
+     "katex": "=-1",
+     "line": "نعوّض بـ minus 2: minus 1، (a)."
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "topic": "Limits by factoring",
+   "question": "Evaluate: $\\lim_{x\\to 2}\\dfrac{x^{2}-4}{x^{2}-5x+6}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "b",
+     "katex": "4"
+    },
+    {
+     "key": "c",
+     "katex": "0"
+    },
+    {
+     "key": "d",
+     "katex": "-4"
+    }
+   ],
+   "correct": "d",
+   "trap": "$4$ comes from dropping the minus of $x-3$ at $x=2$.",
+   "figure": null,
+   "audio": "solutions/audio/problem-09.mp3",
+   "duration_sec": 25.92,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 5.56,
+     "katex": "\\lim_{x\\to 2}\\dfrac{x^{2}-4}{x^{2}-5x+6}\\to\\dfrac{0}{0}",
+     "line": "التعويض بيدي صفر على صفر، والمقام هنا تربيعي كمان، فمحتاجين نفك الاتنين."
+    },
+    {
+     "start": 5.56,
+     "dur": 10.48,
+     "katex": "\\dfrac{(x-2)(x+2)}{(x-2)(x-3)}",
+     "line": "فوق: (x − 2)(x + 2). تحت: رقمين ضربهم 6 ومجموعهم minus 5، يعني minus 2 وminus 3."
+    },
+    {
+     "start": 16.04,
+     "dur": 4.52,
+     "katex": "=\\dfrac{x+2}{x-3}",
+     "line": "نشيل (x − 2): يفضل (x + 2)/(x − 3)."
+    },
+    {
+     "start": 20.56,
+     "dur": 5.36,
+     "katex": "=\\dfrac{4}{-1}=-4",
+     "line": "نعوّض: 4 على minus 1 = minus 4، (d)."
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "topic": "Limits by factoring",
+   "question": "Evaluate: $\\lim_{x\\to 1}\\dfrac{x^{3}-1}{x-1}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "0"
+    },
+    {
+     "key": "b",
+     "katex": "1"
+    },
+    {
+     "key": "c",
+     "katex": "3"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "1 is the trap: the bracket is not $x^{2}+1$, the middle term is there.",
+   "figure": null,
+   "audio": "solutions/audio/problem-10.mp3",
+   "duration_sec": 24.68,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 5.88,
+     "katex": "\\lim_{x\\to 1}\\dfrac{x^{3}-1}{x-1}\\to\\dfrac{0}{0}",
+     "line": "صفر على صفر. البسط مكعب ناقص واحد، ففكره difference of cubes."
+    },
+    {
+     "start": 5.88,
+     "dur": 7.56,
+     "katex": "\\dfrac{(x-1)\\left(x^{2}+x+1\\right)}{x-1}",
+     "line": "x مكعب ناقص 1 = (x − 1)(x تربيع + x + 1)."
+    },
+    {
+     "start": 13.44,
+     "dur": 5.52,
+     "katex": "=x^{2}+x+1",
+     "line": "نشيل (x − 1): يفضل x تربيع + x + 1."
+    },
+    {
+     "start": 18.96,
+     "dur": 5.72,
+     "katex": "=3",
+     "line": "نعوّض بـ 1: 1 + 1 + 1 = 3، (c)."
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "topic": "Limits by factoring",
+   "question": "Evaluate: $\\lim_{x\\to 4}\\dfrac{x^{2}-16}{x^{2}-3x-4}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{5}{8}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{8}{5}"
+    },
+    {
+     "key": "c",
+     "katex": "0"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "$\\\\frac58$ inverts the fraction: substitute into the right order.",
+   "figure": null,
+   "audio": "solutions/audio/problem-11.mp3",
+   "duration_sec": 25.0,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 5.52,
+     "katex": "\\lim_{x\\to 4}\\dfrac{x^{2}-16}{x^{2}-3x-4}\\to\\dfrac{0}{0}",
+     "line": "صفر على صفر تاني، بس هنا الاتنين تربيعي، فنفك الاتنين قبل أي اختصار."
+    },
+    {
+     "start": 5.52,
+     "dur": 9.96,
+     "katex": "\\dfrac{(x-4)(x+4)}{(x-4)(x+1)}",
+     "line": "فوق: (x − 4)(x + 4). تحت: رقمين ضربهم minus 4 ومجموعهم minus 3، يعني minus 4 و1."
+    },
+    {
+     "start": 15.48,
+     "dur": 5.24,
+     "katex": "=\\dfrac{x+4}{x+1}",
+     "line": "نشيل (x − 4): يفضل (x + 4)/(x + 1)."
+    },
+    {
+     "start": 20.72,
+     "dur": 4.28,
+     "katex": "=\\dfrac{8}{5}",
+     "line": "نعوّض: 8 على 5، (b)."
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "topic": "Limits by factoring",
+   "question": "Evaluate: $\\lim_{x\\to -1}\\dfrac{x^{3}+1}{x+1}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "3"
+    },
+    {
+     "key": "b",
+     "katex": "1"
+    },
+    {
+     "key": "c",
+     "katex": "-1"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "The bracket is $x^{2}-x+1$: the middle sign is minus for a sum of cubes.",
+   "figure": null,
+   "audio": "solutions/audio/problem-12.mp3",
+   "duration_sec": 24.84,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.24,
+     "katex": "\\lim_{x\\to -1}\\dfrac{x^{3}+1}{x+1}\\to\\dfrac{0}{0}",
+     "line": "صفر على صفر عند minus 1. البسط مجموع مكعبين، وده بيفك بحدين كمان."
+    },
+    {
+     "start": 6.24,
+     "dur": 7.32,
+     "katex": "\\dfrac{(x+1)\\left(x^{2}-x+1\\right)}{x+1}",
+     "line": "x مكعب زائد 1 = (x + 1)(x تربيع ناقص x زائد 1)."
+    },
+    {
+     "start": 13.56,
+     "dur": 4.96,
+     "katex": "=x^{2}-x+1",
+     "line": "نشيل (x + 1): يفضل x تربيع ناقص x زائد 1."
+    },
+    {
+     "start": 18.52,
+     "dur": 6.32,
+     "katex": "=3",
+     "line": "نعوّض بـ minus 1: 1 + 1 + 1 = 3، (a)."
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "topic": "Limits by factoring",
+   "question": "Evaluate: $\\lim_{x\\to 2}\\dfrac{x^{2}-x-2}{x^{2}-4}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{3}{4}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{4}{3}"
+    },
+    {
+     "key": "c",
+     "katex": "0"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "$\\\\frac43$ flips it; and answering 0 forgets that the factor cancels.",
+   "figure": null,
+   "audio": "solutions/audio/problem-13.mp3",
+   "duration_sec": 27.92,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.72,
+     "katex": "\\lim_{x\\to 2}\\dfrac{x^{2}-x-2}{x^{2}-4}\\to\\dfrac{0}{0}",
+     "line": "التعويض: 4 ناقص 2 ناقص 2 = 0، والمقام 0. صفر على صفر."
+    },
+    {
+     "start": 7.72,
+     "dur": 12.36,
+     "katex": "\\dfrac{(x-2)(x+1)}{(x-2)(x+2)}",
+     "line": "فوق: رقمين ضربهم minus 2 ومجموعهم minus 1، يعني minus 2 و1: (x − 2)(x + 1). تحت: (x − 2)(x + 2)."
+    },
+    {
+     "start": 20.08,
+     "dur": 5.16,
+     "katex": "=\\dfrac{x+1}{x+2}",
+     "line": "نشيل (x − 2): يفضل (x + 1)/(x + 2)."
+    },
+    {
+     "start": 25.24,
+     "dur": 2.68,
+     "katex": "=\\dfrac{3}{4}",
+     "line": "نعوّض: 3 على 4، (a)."
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "topic": "Limits by factoring",
+   "question": "Evaluate: $\\lim_{h\\to 0}\\dfrac{(2+h)^{2}-4}{h}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "b",
+     "katex": "0"
+    },
+    {
+     "key": "c",
+     "katex": "2"
+    },
+    {
+     "key": "d",
+     "katex": "4"
+    }
+   ],
+   "correct": "d",
+   "trap": "Answering 0 by substituting too early: the $h$ cancels first.",
+   "figure": null,
+   "audio": "solutions/audio/problem-14.mp3",
+   "duration_sec": 23.16,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.76,
+     "katex": "\\lim_{h\\to 0}\\dfrac{(2+h)^{2}-4}{h}\\to\\dfrac{0}{0}",
+     "line": "الـ variable هنا h، والـ limit عند صفر. التعويض بيدي صفر على صفر، فمحتاجين نفك الـ bracket."
+    },
+    {
+     "start": 6.76,
+     "dur": 7.64,
+     "katex": "\\dfrac{4+4h+h^{2}-4}{h}=\\dfrac{4h+h^{2}}{h}",
+     "line": "نفك: 4 + 4h + h تربيع، والـ 4 بتتشال مع الـ minus 4."
+    },
+    {
+     "start": 14.4,
+     "dur": 4.72,
+     "katex": "=4+h",
+     "line": "ناخد h عامل مشترك ونشيلها: يفضل 4 + h."
+    },
+    {
+     "start": 19.12,
+     "dur": 4.04,
+     "katex": "=4",
+     "line": "نعوّض بـ h = 0: 4، (d)."
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "topic": "Limits by rationalising",
+   "question": "Evaluate: $\\lim_{x\\to 0}\\dfrac{\\sqrt{3+x}-\\sqrt{3}}{x}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "4"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{1}{4}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{1}{2\\sqrt{3}}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{The limit does not exist.}"
+    }
+   ],
+   "correct": "c",
+   "trap": "The answer $\\\\frac14$ belongs to the other model; here both roots equal $\\\\sqrt3$, so the denominator is $2\\\\sqrt3$.",
+   "figure": null,
+   "audio": "solutions/audio/problem-15.mp3",
+   "duration_sec": 36.12,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 8.36,
+     "katex": "\\lim_{x\\to 0}\\dfrac{\\sqrt{3+x}-\\sqrt{3}}{x}\\to\\dfrac{0}{0}",
+     "line": "ده سؤال الامتحان. الشكل اللي بيقول لك الطريقة: root ناقص root، والـ x تحت. التعويض بيدي صفر على صفر."
+    },
+    {
+     "start": 8.36,
+     "dur": 7.64,
+     "katex": "\\times\\dfrac{\\sqrt{3+x}+\\sqrt{3}}{\\sqrt{3+x}+\\sqrt{3}}",
+     "line": "أول ما تشوف root ناقص root، اعرف إن الـ route هو الـ conjugate: نضرب فوق وتحت في (root زائد root)."
+    },
+    {
+     "start": 16.0,
+     "dur": 8.84,
+     "katex": "\\dfrac{(3+x)-3}{x\\left(\\sqrt{3+x}+\\sqrt{3}\\right)}=\\dfrac{x}{x\\left(\\sqrt{3+x}+\\sqrt{3}\\right)}",
+     "line": "فوق بقى difference of squares: (3 + x) ناقص 3 = x. والـ x بتتشال مع اللي تحت."
+    },
+    {
+     "start": 24.84,
+     "dur": 6.96,
+     "katex": "\\dfrac{1}{\\sqrt{3+x}+\\sqrt{3}}\\to\\dfrac{1}{2\\sqrt{3}}",
+     "line": "يفضل 1 على (root of 3 + x زائد root of 3)، ونعوّض بصفر."
+    },
+    {
+     "start": 31.8,
+     "dur": 4.32,
+     "katex": "=\\dfrac{1}{2\\sqrt{3}}",
+     "line": "يبقى (c). اللي يختار 1/4 يبقى حسبها كأن الـ 3 هي 4."
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "topic": "Limits by rationalising",
+   "question": "Evaluate: $\\lim_{x\\to 2}\\dfrac{\\sqrt{x+2}-2}{x-2}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "4"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{1}{4}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{1}{2\\sqrt{3}}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{The limit does not exist.}"
+    }
+   ],
+   "correct": "b",
+   "trap": "(c) is the other model's answer: do not carry it across, the roots here are both 2.",
+   "figure": null,
+   "audio": "solutions/audio/problem-16.mp3",
+   "duration_sec": 22.84,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.04,
+     "katex": "\\lim_{x\\to 2}\\dfrac{\\sqrt{x+2}-2}{x-2}\\to\\dfrac{0}{0}",
+     "line": "نفس سؤال الموديل A بالحرف في الفكرة، بس الـ point اتغيرت. صفر على صفر برضه."
+    },
+    {
+     "start": 6.04,
+     "dur": 4.16,
+     "katex": "\\times\\dfrac{\\sqrt{x+2}+2}{\\sqrt{x+2}+2}",
+     "line": "الـ conjugate: نضرب في (root of x + 2 زائد 2)."
+    },
+    {
+     "start": 10.2,
+     "dur": 7.36,
+     "katex": "\\dfrac{(x+2)-4}{(x-2)\\left(\\sqrt{x+2}+2\\right)}=\\dfrac{1}{\\sqrt{x+2}+2}",
+     "line": "فوق: (x + 2) ناقص 4 = x ناقص 2، بيتشال مع المقام."
+    },
+    {
+     "start": 17.56,
+     "dur": 5.28,
+     "katex": "=\\dfrac{1}{4}",
+     "line": "نعوّض بـ 2: 1 على (2 + 2) = ربع، (b)."
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "topic": "Limits by rationalising",
+   "question": "Evaluate: $\\lim_{x\\to 0}\\dfrac{\\sqrt{9+x}-3}{x}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\text{The limit does not exist.}"
+    },
+    {
+     "key": "b",
+     "katex": "6"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{1}{3}"
+    },
+    {
+     "key": "d",
+     "katex": "\\dfrac{1}{6}"
+    }
+   ],
+   "correct": "d",
+   "trap": "$\\\\frac13$ comes from using only one root in the denominator.",
+   "figure": null,
+   "audio": "solutions/audio/problem-17.mp3",
+   "duration_sec": 17.32,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.48,
+     "katex": "\\lim_{x\\to 0}\\dfrac{\\sqrt{9+x}-3}{x}\\to\\dfrac{0}{0}",
+     "line": "نفس الشكل: root ناقص عدد، وعلى x. صفر على صفر، فالـ conjugate."
+    },
+    {
+     "start": 6.48,
+     "dur": 3.8,
+     "katex": "\\dfrac{(9+x)-9}{x\\left(\\sqrt{9+x}+3\\right)}",
+     "line": "نضرب في (root of 9 + x زائد 3)."
+    },
+    {
+     "start": 10.28,
+     "dur": 7.04,
+     "katex": "=\\dfrac{1}{\\sqrt{9+x}+3}\\to\\dfrac{1}{6}",
+     "line": "الـ x تتشال، يفضل 1 على (root زائد 3)، وعند صفر: 1 على 6، (d)."
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "topic": "Limits by rationalising",
+   "question": "Evaluate: $\\lim_{x\\to 4}\\dfrac{\\sqrt{2x+1}-3}{x-4}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{2}{3}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{1}{3}"
+    },
+    {
+     "key": "c",
+     "katex": "3"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{The limit does not exist.}"
+    }
+   ],
+   "correct": "b",
+   "trap": "Forgetting the 2 from $2x+1-9$ gives $\\\\frac16$, the classic slip.",
+   "figure": null,
+   "audio": "solutions/audio/problem-18.mp3",
+   "duration_sec": 25.36,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 10.0,
+     "katex": "\\lim_{x\\to 4}\\dfrac{\\sqrt{2x+1}-3}{x-4}\\to\\dfrac{0}{0}",
+     "line": "هنا الـ root جواها 2x، مش x لوحدها. الفرق إن لما نحسب الفرق فوق، بيطلع 2 في (x ناقص 4)، فالـ 2 مهمة."
+    },
+    {
+     "start": 10.0,
+     "dur": 4.28,
+     "katex": "\\dfrac{(2x+1)-9}{(x-4)\\left(\\sqrt{2x+1}+3\\right)}=\\dfrac{2(x-4)}{(x-4)\\left(\\sqrt{2x+1}+3\\right)}",
+     "line": "نضرب في الـ conjugate (root of 2x + 1 زائد 3)."
+    },
+    {
+     "start": 14.28,
+     "dur": 6.76,
+     "katex": "=\\dfrac{2}{\\sqrt{2x+1}+3}\\to\\dfrac{2}{6}",
+     "line": "نشيل (x − 4): يفضل 2 على (root زائد 3)، وعند 4: 2 على 6."
+    },
+    {
+     "start": 21.04,
+     "dur": 4.32,
+     "katex": "=\\dfrac{1}{3}",
+     "line": "يساوي 1/3، (b). اللي ينسى الـ 2 يطلع 1/6."
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "topic": "Limits by rationalising",
+   "question": "Evaluate: $\\lim_{x\\to 3}\\dfrac{\\sqrt{x+1}-2}{x-3}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{1}{2}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{1}{4}"
+    },
+    {
+     "key": "c",
+     "katex": "4"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{The limit does not exist.}"
+    }
+   ],
+   "correct": "b",
+   "trap": "$\\\\frac12$ uses a single root in the denominator instead of the sum.",
+   "figure": null,
+   "audio": "solutions/audio/problem-19.mp3",
+   "duration_sec": 20.04,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.76,
+     "katex": "\\lim_{x\\to 3}\\dfrac{\\sqrt{x+1}-2}{x-3}\\to\\dfrac{0}{0}",
+     "line": "نفس الـ pattern. التعويض: root of 4 ناقص 2 = 0، والمقام 0."
+    },
+    {
+     "start": 7.76,
+     "dur": 4.04,
+     "katex": "\\dfrac{(x+1)-4}{(x-3)\\left(\\sqrt{x+1}+2\\right)}=\\dfrac{x-3}{(x-3)\\left(\\sqrt{x+1}+2\\right)}",
+     "line": "نضرب في (root of x + 1 زائد 2)."
+    },
+    {
+     "start": 11.8,
+     "dur": 8.24,
+     "katex": "=\\dfrac{1}{4}",
+     "line": "نشيل (x − 3): 1 على (root زائد 2)، وعند 3: 1 على 4، (b)."
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "topic": "Limits by rationalising",
+   "question": "Evaluate: $\\lim_{x\\to 5}\\dfrac{\\sqrt{3x-6}-3}{x-5}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\text{The limit does not exist.}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{3}{2}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{1}{6}"
+    },
+    {
+     "key": "d",
+     "katex": "\\dfrac{1}{2}"
+    }
+   ],
+   "correct": "d",
+   "trap": "$\\\\frac16$ drops the 3 that comes from $3x-6-9$.",
+   "figure": null,
+   "audio": "solutions/audio/problem-20.mp3",
+   "duration_sec": 19.16,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 5.92,
+     "katex": "\\lim_{x\\to 5}\\dfrac{\\sqrt{3x-6}-3}{x-5}\\to\\dfrac{0}{0}",
+     "line": "root جواها 3x ناقص 6. نفس الطريقة، بس خد بالك من المعامل لما تطرح."
+    },
+    {
+     "start": 5.92,
+     "dur": 4.36,
+     "katex": "\\dfrac{(3x-6)-9}{(x-5)\\left(\\sqrt{3x-6}+3\\right)}=\\dfrac{3(x-5)}{(x-5)\\left(\\sqrt{3x-6}+3\\right)}",
+     "line": "نضرب في (root of 3x − 6 زائد 3)."
+    },
+    {
+     "start": 10.28,
+     "dur": 8.88,
+     "katex": "=\\dfrac{3}{6}=\\dfrac{1}{2}",
+     "line": "نشيل (x − 5): 3 على (root زائد 3)، وعند 5: 3 على 6 = 1/2، (d)."
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "topic": "Limits by rationalising",
+   "question": "Evaluate: $\\lim_{x\\to 0}\\dfrac{\\sqrt{1+x}-\\sqrt{1-x}}{x}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "1"
+    },
+    {
+     "key": "b",
+     "katex": "0"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{1}{2}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{The limit does not exist.}"
+    }
+   ],
+   "correct": "a",
+   "trap": "$\\\\frac12$ forgets that the numerator difference is $2x$, not $x$.",
+   "figure": null,
+   "audio": "solutions/audio/problem-21.mp3",
+   "duration_sec": 20.8,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.76,
+     "katex": "\\lim_{x\\to 0}\\dfrac{\\sqrt{1+x}-\\sqrt{1-x}}{x}\\to\\dfrac{0}{0}",
+     "line": "شكل جديد شوية: الاتنين roots، بس واحد بزائد والثاني بminus. الـ conjugate هنا بيفرق كتير."
+    },
+    {
+     "start": 7.76,
+     "dur": 3.92,
+     "katex": "\\dfrac{(1+x)-(1-x)}{x\\left(\\sqrt{1+x}+\\sqrt{1-x}\\right)}",
+     "line": "نضرب في (root of 1 + x زائد root of 1 − x)."
+    },
+    {
+     "start": 11.68,
+     "dur": 4.24,
+     "katex": "=\\dfrac{2x}{x\\left(\\sqrt{1+x}+\\sqrt{1-x}\\right)}=\\dfrac{2}{\\sqrt{1+x}+\\sqrt{1-x}}",
+     "line": "فوق: 2x، وبتتشال مع الـ x تحت."
+    },
+    {
+     "start": 15.92,
+     "dur": 4.88,
+     "katex": "=\\dfrac{2}{2}=1",
+     "line": "عند صفر: 2 على (1 + 1) = 1، (a)."
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "topic": "Limits by rationalising",
+   "question": "Evaluate: $\\lim_{x\\to 1}\\dfrac{x-1}{\\sqrt{x}-1}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "2"
+    },
+    {
+     "key": "b",
+     "katex": "1"
+    },
+    {
+     "key": "c",
+     "katex": "0"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{The limit does not exist.}"
+    }
+   ],
+   "correct": "a",
+   "trap": "Answering 0: the fraction is not zero, the factor cancels and leaves 2.",
+   "figure": null,
+   "audio": "solutions/audio/problem-22.mp3",
+   "duration_sec": 19.16,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 5.88,
+     "katex": "\\lim_{x\\to 1}\\dfrac{x-1}{\\sqrt{x}-1}\\to\\dfrac{0}{0}",
+     "line": "هنا الـ root في المقام مش في البسط. الـ conjugate يشتغل برضه، بس المقلوب."
+    },
+    {
+     "start": 5.88,
+     "dur": 3.6,
+     "katex": "\\dfrac{(x-1)\\left(\\sqrt{x}+1\\right)}{x-1}",
+     "line": "نضرب فوق وتحت في (root of x زائد 1)."
+    },
+    {
+     "start": 9.48,
+     "dur": 6.28,
+     "katex": "=\\sqrt{x}+1",
+     "line": "تحت بقى x ناقص 1، بيتشال مع اللي فوق، يفضل root of x زائد 1."
+    },
+    {
+     "start": 15.76,
+     "dur": 3.4,
+     "katex": "=2",
+     "line": "عند x = 1: 2، (a)."
+    }
+   ]
+  },
+  {
+   "index": 23,
+   "topic": "Limits by rationalising",
+   "question": "Evaluate: $\\lim_{x\\to 4}\\dfrac{x-4}{\\sqrt{x}-2}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "2"
+    },
+    {
+     "key": "b",
+     "katex": "4"
+    },
+    {
+     "key": "c",
+     "katex": "0"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{The limit does not exist.}"
+    }
+   ],
+   "correct": "b",
+   "trap": "$2$ is the value of the root, not the limit: the whole bracket survives.",
+   "figure": null,
+   "audio": "solutions/audio/problem-23.mp3",
+   "duration_sec": 15.56,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 5.16,
+     "katex": "\\lim_{x\\to 4}\\dfrac{x-4}{\\sqrt{x}-2}\\to\\dfrac{0}{0}",
+     "line": "نفس فكرة اللي قبله، بأرقام مختلفة. صفر على صفر، والـ root تحت."
+    },
+    {
+     "start": 5.16,
+     "dur": 2.88,
+     "katex": "\\dfrac{(x-4)\\left(\\sqrt{x}+2\\right)}{x-4}",
+     "line": "نضرب في (root of x زائد 2)."
+    },
+    {
+     "start": 8.04,
+     "dur": 4.88,
+     "katex": "=\\sqrt{x}+2",
+     "line": "يتشال (x − 4): يفضل root of x زائد 2."
+    },
+    {
+     "start": 12.92,
+     "dur": 2.64,
+     "katex": "=4",
+     "line": "عند 4: 4، (b)."
+    }
+   ]
+  },
+  {
+   "index": 24,
+   "topic": "Limits by rationalising",
+   "question": "Evaluate: $\\lim_{x\\to 2}\\dfrac{\\sqrt{4x+1}-3}{x-2}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{2}{3}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{4}{3}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{1}{3}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{The limit does not exist.}"
+    }
+   ],
+   "correct": "a",
+   "trap": "$\\\\frac43$ forgets to add the root to 3 in the denominator.",
+   "figure": null,
+   "audio": "solutions/audio/problem-24.mp3",
+   "duration_sec": 22.44,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.16,
+     "katex": "\\lim_{x\\to 2}\\dfrac{\\sqrt{4x+1}-3}{x-2}\\to\\dfrac{0}{0}",
+     "line": "root جواها 4x. التعويض: root of 9 ناقص 3 = 0، والمقام 0."
+    },
+    {
+     "start": 7.16,
+     "dur": 5.36,
+     "katex": "\\dfrac{(4x+1)-9}{(x-2)\\left(\\sqrt{4x+1}+3\\right)}=\\dfrac{4(x-2)}{(x-2)\\left(\\sqrt{4x+1}+3\\right)}",
+     "line": "نضرب في (root of 4x + 1 زائد 3)."
+    },
+    {
+     "start": 12.52,
+     "dur": 7.08,
+     "katex": "=\\dfrac{4}{6}",
+     "line": "نشيل (x − 2): 4 على (root زائد 3)، وعند 2: 4 على 6."
+    },
+    {
+     "start": 19.6,
+     "dur": 2.84,
+     "katex": "=\\dfrac{2}{3}",
+     "line": "يساوي 2/3، (a)."
+    }
+   ]
+  },
+  {
+   "index": 25,
+   "topic": "Limits with complex fractions",
+   "question": "Evaluate: $\\lim_{h\\to 0}\\dfrac{\\dfrac{1}{2+h}-\\dfrac{1}{2}}{h}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{1}{4}"
+    },
+    {
+     "key": "b",
+     "katex": "-\\dfrac{1}{4}"
+    },
+    {
+     "key": "c",
+     "katex": "-\\dfrac{1}{2}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{The limit does not exist.}"
+    }
+   ],
+   "correct": "b",
+   "trap": "Losing the minus in $(2-(2+h))=-h$ turns the answer positive.",
+   "figure": null,
+   "audio": "solutions/audio/problem-25.mp3",
+   "duration_sec": 24.88,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.32,
+     "katex": "\\lim_{h\\to 0}\\dfrac{\\dfrac{1}{2+h}-\\dfrac{1}{2}}{h}",
+     "line": "كسر جوه كسر. الـ route: نوحّد مقامات الجزء اللي فوق الأول، وبعدين نقسم على h."
+    },
+    {
+     "start": 7.32,
+     "dur": 9.12,
+     "katex": "\\dfrac{2-(2+h)}{2(2+h)}=\\dfrac{-h}{2(2+h)}",
+     "line": "توحيد: (2 ناقص (2 + h)) على (2(2 + h))، يعني minus h على (2(2 + h))."
+    },
+    {
+     "start": 16.44,
+     "dur": 4.28,
+     "katex": "=\\dfrac{-1}{2(2+h)}",
+     "line": "نقسم على h: يعني نضرب في 1/h، والـ h بتتشال."
+    },
+    {
+     "start": 20.72,
+     "dur": 4.16,
+     "katex": "=-\\dfrac{1}{4}",
+     "line": "عند h = 0: minus 1 على 4، (b)."
+    }
+   ]
+  },
+  {
+   "index": 26,
+   "topic": "Limits with complex fractions",
+   "question": "Evaluate: $\\lim_{x\\to 3}\\dfrac{\\dfrac{1}{x}-\\dfrac{1}{3}}{x-3}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{1}{9}"
+    },
+    {
+     "key": "b",
+     "katex": "-\\dfrac{1}{9}"
+    },
+    {
+     "key": "c",
+     "katex": "-\\dfrac{1}{3}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "Missing that $3-x=-(x-3)$ gives $+\\\\frac19$.",
+   "figure": null,
+   "audio": "solutions/audio/problem-26.mp3",
+   "duration_sec": 22.52,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.6,
+     "katex": "\\lim_{x\\to 3}\\dfrac{\\dfrac{1}{x}-\\dfrac{1}{3}}{x-3}",
+     "line": "نفس الشكل، بس الـ point 3 مش صفر. الفكرة واحدة: كسر واحد فوق، وبعدين نقسم."
+    },
+    {
+     "start": 6.6,
+     "dur": 4.24,
+     "katex": "\\dfrac{3-x}{3x}",
+     "line": "توحيد المقامات: (3 ناقص x) على 3x."
+    },
+    {
+     "start": 10.84,
+     "dur": 7.68,
+     "katex": "=\\dfrac{-(x-3)}{3x(x-3)}=\\dfrac{-1}{3x}",
+     "line": "نقسم على (x − 3). خد بالك: 3 ناقص x = minus (x − 3)."
+    },
+    {
+     "start": 18.52,
+     "dur": 4.0,
+     "katex": "=-\\dfrac{1}{9}",
+     "line": "عند x = 3: minus 1 على 9، (b)."
+    }
+   ]
+  },
+  {
+   "index": 27,
+   "topic": "Limits with complex fractions",
+   "question": "Evaluate: $\\lim_{x\\to 1}\\dfrac{\\dfrac{1}{x}-1}{x-1}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "b",
+     "katex": "1"
+    },
+    {
+     "key": "c",
+     "katex": "0"
+    },
+    {
+     "key": "d",
+     "katex": "-1"
+    }
+   ],
+   "correct": "d",
+   "trap": "$1$ is the sign slip: $1-x$ and $x-1$ differ by a minus.",
+   "figure": null,
+   "audio": "solutions/audio/problem-27.mp3",
+   "duration_sec": 18.76,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 5.96,
+     "katex": "\\lim_{x\\to 1}\\dfrac{\\dfrac{1}{x}-1}{x-1}",
+     "line": "صفر على صفر. الـ 1 اللي فوق نكتبها x على x عشان نوحّد."
+    },
+    {
+     "start": 5.96,
+     "dur": 2.56,
+     "katex": "\\dfrac{1-x}{x}",
+     "line": "فوق: (1 − x)/x."
+    },
+    {
+     "start": 8.52,
+     "dur": 6.44,
+     "katex": "=\\dfrac{-(x-1)}{x(x-1)}=\\dfrac{-1}{x}",
+     "line": "نقسم على (x − 1)، و1 − x = minus (x − 1)."
+    },
+    {
+     "start": 14.96,
+     "dur": 3.8,
+     "katex": "=-1",
+     "line": "عند x = 1: minus 1، (d)."
+    }
+   ]
+  },
+  {
+   "index": 28,
+   "topic": "Limits with complex fractions",
+   "question": "Evaluate: $\\lim_{h\\to 0}\\dfrac{(x+h)^{2}-x^{2}}{h}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "2x"
+    },
+    {
+     "key": "b",
+     "katex": "x"
+    },
+    {
+     "key": "c",
+     "katex": "2x+h"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "$2x+h$ is the value before the limit: the $h$ must go.",
+   "figure": null,
+   "audio": "solutions/audio/problem-28.mp3",
+   "duration_sec": 23.52,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.8,
+     "katex": "\\lim_{h\\to 0}\\dfrac{(x+h)^{2}-x^{2}}{h}",
+     "line": "الـ limit في h، والـ x ثابت. ده الشكل اللي بيطلع منه الـ derivative، فخد بالك من آخر خطوة."
+    },
+    {
+     "start": 6.8,
+     "dur": 7.6,
+     "katex": "\\dfrac{x^{2}+2xh+h^{2}-x^{2}}{h}=\\dfrac{2xh+h^{2}}{h}",
+     "line": "نفك: x تربيع زائد 2xh زائد h تربيع، والـ x تربيع بتتشال."
+    },
+    {
+     "start": 14.4,
+     "dur": 4.6,
+     "katex": "=2x+h",
+     "line": "ناخد h عامل مشترك ونشيلها: 2x + h."
+    },
+    {
+     "start": 19.0,
+     "dur": 4.52,
+     "katex": "=2x",
+     "line": "نعوّض h = 0: 2x، (a)."
+    }
+   ]
+  },
+  {
+   "index": 29,
+   "topic": "Limits with complex fractions",
+   "question": "Evaluate: $\\lim_{x\\to 2}\\dfrac{\\dfrac{1}{x-1}-1}{x-2}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "b",
+     "katex": "1"
+    },
+    {
+     "key": "c",
+     "katex": "0"
+    },
+    {
+     "key": "d",
+     "katex": "-1"
+    }
+   ],
+   "correct": "d",
+   "trap": "$+1$ again: the numerator difference runs the other way.",
+   "figure": null,
+   "audio": "solutions/audio/problem-29.mp3",
+   "duration_sec": 22.0,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 5.48,
+     "katex": "\\lim_{x\\to 2}\\dfrac{\\dfrac{1}{x-1}-1}{x-2}",
+     "line": "الـ 1 فوق نكتبها (x − 1) على (x − 1) عشان نوحّد المقامات."
+    },
+    {
+     "start": 5.48,
+     "dur": 5.68,
+     "katex": "\\dfrac{2-x}{x-1}",
+     "line": "فوق: (1 − (x − 1))/(x − 1) = (2 − x)/(x − 1)."
+    },
+    {
+     "start": 11.16,
+     "dur": 7.0,
+     "katex": "=\\dfrac{-(x-2)}{(x-1)(x-2)}=\\dfrac{-1}{x-1}",
+     "line": "نقسم على (x − 2)، و2 − x = minus (x − 2)."
+    },
+    {
+     "start": 18.16,
+     "dur": 3.84,
+     "katex": "=-1",
+     "line": "عند x = 2: minus 1، (d)."
+    }
+   ]
+  },
+  {
+   "index": 30,
+   "topic": "One-sided limits and existence",
+   "question": "If $f(x)=\\begin{cases}2x+1, & x<3\\\\ x+2, & x\\ge 3\\end{cases}$, then $\\lim_{x\\to 3}f(x)=$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "7"
+    },
+    {
+     "key": "b",
+     "katex": "5"
+    },
+    {
+     "key": "c",
+     "katex": "\\text{does not exist}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "Picking 7 because it comes from the branch with $x<3$: a two-sided limit needs both sides to agree.",
+   "figure": null,
+   "audio": "solutions/audio/problem-30.mp3",
+   "duration_sec": 25.4,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 8.28,
+     "katex": "f(x)=\\begin{cases}2x+1, & x<3\\\\ x+2, & x\\ge 3\\end{cases}",
+     "line": "دالة piecewise عند النقطة اللي بتتغير عندها. الـ route الوحيدة: نحسب الـ limit من الشمال ومن اليمين، ونقارن."
+    },
+    {
+     "start": 8.28,
+     "dur": 5.0,
+     "katex": "\\lim_{x\\to 3^{-}}f(x)=2(3)+1=7",
+     "line": "من الشمال: بنستخدم 2x + 1، عند 3 بيدي 7."
+    },
+    {
+     "start": 13.28,
+     "dur": 5.76,
+     "katex": "\\lim_{x\\to 3^{+}}f(x)=3+2=5",
+     "line": "من اليمين: بنستخدم x + 2، عند 3 بيدي 5."
+    },
+    {
+     "start": 19.04,
+     "dur": 6.36,
+     "katex": "7\\neq 5\\;\\Rightarrow\\;\\text{DNE}",
+     "line": "الاتنين مختلفين، فالـ limit مش موجودة، (c). مفيش قاعدة تقول نختار واحدة منهم."
+    }
+   ]
+  },
+  {
+   "index": 31,
+   "topic": "One-sided limits and existence",
+   "question": "If $f(x)=\\begin{cases}2x+1, & x<3\\\\ x+2, & x\\ge 3\\end{cases}$, then $\\lim_{x\\to 3^{+}}f(x)=$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "b",
+     "katex": "7"
+    },
+    {
+     "key": "c",
+     "katex": "\\text{does not exist}"
+    },
+    {
+     "key": "d",
+     "katex": "5"
+    }
+   ],
+   "correct": "d",
+   "trap": "7 is the left-hand limit; the plus sign on the 3 asks for the right only.",
+   "figure": null,
+   "audio": "solutions/audio/problem-31.mp3",
+   "duration_sec": 19.64,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.44,
+     "katex": "\\lim_{x\\to 3^{+}}f(x)",
+     "line": "السؤال بيطلب ناحية واحدة بس: من اليمين. فمحتاجين الجزء اللي شغال لما x أكبر من 3."
+    },
+    {
+     "start": 7.44,
+     "dur": 6.2,
+     "katex": "x\\ge 3\\;\\Rightarrow\\;f(x)=x+2",
+     "line": "الجزء ده هو x + 2، لأن الشرط x أكبر من أو يساوي 3."
+    },
+    {
+     "start": 13.64,
+     "dur": 6.0,
+     "katex": "=5",
+     "line": "نعوّض: 3 + 2 = 5، (d). الناحية التانية مالهاش دعوة هنا."
+    }
+   ]
+  },
+  {
+   "index": 32,
+   "topic": "One-sided limits and existence",
+   "question": "Evaluate: $\\lim_{x\\to 0^{+}}\\dfrac{1}{x}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "-\\infty"
+    },
+    {
+     "key": "b",
+     "katex": "+\\infty"
+    },
+    {
+     "key": "c",
+     "katex": "0"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{does not exist}"
+    }
+   ],
+   "correct": "b",
+   "trap": "Writing 'does not exist' without saying which infinity: the one-sided behaviour is definite.",
+   "figure": null,
+   "audio": "solutions/audio/problem-32.mp3",
+   "duration_sec": 18.68,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.16,
+     "katex": "\\lim_{x\\to 0^{+}}\\dfrac{1}{x}",
+     "line": "المقام بيروح صفر، والبسط ثابت. الشكل ده بيطلع infinity، والسؤال: أي ناحية؟"
+    },
+    {
+     "start": 7.16,
+     "dur": 9.32,
+     "katex": "x=0.01\\;\\Rightarrow\\;\\dfrac{1}{x}=100",
+     "line": "من اليمين، x أعداد صغيرة موجبة، زي 0.01. واحد على 0.01 = 100، وبيكبر."
+    },
+    {
+     "start": 16.48,
+     "dur": 2.2,
+     "katex": "=+\\infty",
+     "line": "يبقى plus infinity، (b)."
+    }
+   ]
+  },
+  {
+   "index": 33,
+   "topic": "One-sided limits and existence",
+   "question": "Evaluate: $\\lim_{x\\to 0^{-}}\\dfrac{1}{x}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "+\\infty"
+    },
+    {
+     "key": "b",
+     "katex": "-\\infty"
+    },
+    {
+     "key": "c",
+     "katex": "0"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{does not exist}"
+    }
+   ],
+   "correct": "b",
+   "trap": "The sign of the denominator decides the sign of the infinity; both sides give infinity, opposite ones.",
+   "figure": null,
+   "audio": "solutions/audio/problem-33.mp3",
+   "duration_sec": 17.04,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 4.84,
+     "katex": "\\lim_{x\\to 0^{-}}\\dfrac{1}{x}",
+     "line": "نفس الكسر، بس من الشمال. الـ x أعداد صغيرة سالبة."
+    },
+    {
+     "start": 4.84,
+     "dur": 7.48,
+     "katex": "x=-0.01\\;\\Rightarrow\\;\\dfrac{1}{x}=-100",
+     "line": "مثال: x = minus 0.01، وواحد عليها = minus 100."
+    },
+    {
+     "start": 12.32,
+     "dur": 4.72,
+     "katex": "=-\\infty",
+     "line": "وبيكبر في السالب، يعني minus infinity، (b)."
+    }
+   ]
+  },
+  {
+   "index": 34,
+   "topic": "One-sided limits and existence",
+   "question": "Evaluate: $\\lim_{x\\to 0}\\dfrac{|x|}{x}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "1"
+    },
+    {
+     "key": "b",
+     "katex": "-1"
+    },
+    {
+     "key": "c",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{does not exist}"
+    }
+   ],
+   "correct": "d",
+   "trap": "Answering 1: that is only the right-hand side.",
+   "figure": null,
+   "audio": "solutions/audio/problem-34.mp3",
+   "duration_sec": 25.52,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.2,
+     "katex": "\\lim_{x\\to 0}\\dfrac{|x|}{x}",
+     "line": "فيه absolute value. دي إشارة إن الدالة بتتصرف بشكل مختلف على الناحيتين، فلازم نختبر الاتنين."
+    },
+    {
+     "start": 7.2,
+     "dur": 6.48,
+     "katex": "x>0:\\ \\dfrac{|x|}{x}=1",
+     "line": "من اليمين: x موجب، فـ |x| = x، والكسر = 1."
+    },
+    {
+     "start": 13.68,
+     "dur": 7.12,
+     "katex": "x<0:\\ \\dfrac{|x|}{x}=-1",
+     "line": "من الشمال: x سالب، فـ |x| = minus x، والكسر = minus 1."
+    },
+    {
+     "start": 20.8,
+     "dur": 4.72,
+     "katex": "1\\neq -1\\;\\Rightarrow\\;\\text{DNE}",
+     "line": "1 لا تساوي minus 1، فالـ limit مش موجودة، (d)."
+    }
+   ]
+  },
+  {
+   "index": 35,
+   "topic": "One-sided limits and existence",
+   "question": "Evaluate: $\\lim_{x\\to 2^{+}}\\dfrac{x+1}{x-2}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "3"
+    },
+    {
+     "key": "b",
+     "katex": "-\\infty"
+    },
+    {
+     "key": "c",
+     "katex": "+\\infty"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{does not exist}"
+    }
+   ],
+   "correct": "c",
+   "trap": "3 is the value of the numerator, not the limit.",
+   "figure": null,
+   "audio": "solutions/audio/problem-35.mp3",
+   "duration_sec": 17.52,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.16,
+     "katex": "\\lim_{x\\to 2^{+}}\\dfrac{x+1}{x-2}",
+     "line": "المقام بيروح صفر، والبسط بيروح 3، مش صفر. يبقى الناتج infinity، والمهم إشارتها."
+    },
+    {
+     "start": 7.16,
+     "dur": 6.12,
+     "katex": "x-2\\to 0^{+},\\quad x+1\\to 3",
+     "line": "من اليمين: x − 2 عدد صغير موجب، والبسط 3 موجب."
+    },
+    {
+     "start": 13.28,
+     "dur": 4.24,
+     "katex": "=+\\infty",
+     "line": "موجب على موجب صغير = plus infinity، (c)."
+    }
+   ]
+  },
+  {
+   "index": 36,
+   "topic": "One-sided limits and existence",
+   "question": "Evaluate: $\\lim_{x\\to 2^{-}}\\dfrac{x+1}{x-2}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "3"
+    },
+    {
+     "key": "b",
+     "katex": "+\\infty"
+    },
+    {
+     "key": "c",
+     "katex": "-\\infty"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{does not exist}"
+    }
+   ],
+   "correct": "c",
+   "trap": "The answer flips with the side: numerator sign unchanged, denominator sign flipped.",
+   "figure": null,
+   "audio": "solutions/audio/problem-36.mp3",
+   "duration_sec": 13.52,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.32,
+     "katex": "\\lim_{x\\to 2^{-}}\\dfrac{x+1}{x-2}",
+     "line": "نفس الدالة، الناحية التانية. البسط لسه موجب، والمقام سالب صغير."
+    },
+    {
+     "start": 6.32,
+     "dur": 3.68,
+     "katex": "x-2\\to 0^{-}",
+     "line": "من الشمال: x − 2 عدد صغير سالب."
+    },
+    {
+     "start": 10.0,
+     "dur": 3.52,
+     "katex": "=-\\infty",
+     "line": "موجب على سالب = minus infinity، (c)."
+    }
+   ]
+  },
+  {
+   "index": 37,
+   "topic": "Limits at infinity",
+   "question": "Evaluate: $\\lim_{x\\to\\infty}\\dfrac{3x^{2}+5}{x^{2}-2}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "3"
+    },
+    {
+     "key": "b",
+     "katex": "0"
+    },
+    {
+     "key": "c",
+     "katex": "\\infty"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "$\\\\infty$ is for a bigger degree on top; equal degrees give the ratio of coefficients.",
+   "figure": null,
+   "audio": "solutions/audio/problem-37.mp3",
+   "duration_sec": 24.08,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.68,
+     "katex": "\\lim_{x\\to\\infty}\\dfrac{3x^{2}+5}{x^{2}-2}",
+     "line": "limit عند infinity. الـ route: نقسم البسط والمقام على أعلى power موجودة، وهي x تربيع."
+    },
+    {
+     "start": 6.68,
+     "dur": 6.52,
+     "katex": "\\dfrac{3+\\dfrac{5}{x^{2}}}{1-\\dfrac{2}{x^{2}}}",
+     "line": "نقسم: 3 + 5/x تربيع فوق، و1 − 2/x تربيع تحت."
+    },
+    {
+     "start": 13.2,
+     "dur": 3.4,
+     "katex": "\\dfrac{5}{x^{2}}\\to 0,\\quad \\dfrac{2}{x^{2}}\\to 0",
+     "line": "أي حد فيه x في المقام بيروح صفر عند infinity."
+    },
+    {
+     "start": 16.6,
+     "dur": 7.48,
+     "katex": "=3",
+     "line": "يفضل 3 على 1 = 3، (a). ولاحظ: الدرجتين متساويتين، فالجواب نسبة المعاملين."
+    }
+   ]
+  },
+  {
+   "index": 38,
+   "topic": "Limits at infinity",
+   "question": "Evaluate: $\\lim_{x\\to\\infty}\\dfrac{2x+1}{x^{2}+3}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "b",
+     "katex": "2"
+    },
+    {
+     "key": "c",
+     "katex": "\\infty"
+    },
+    {
+     "key": "d",
+     "katex": "0"
+    }
+   ],
+   "correct": "d",
+   "trap": "2 is the leading coefficient on top; with a bigger degree below the limit is 0.",
+   "figure": null,
+   "audio": "solutions/audio/problem-38.mp3",
+   "duration_sec": 19.08,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.92,
+     "katex": "\\lim_{x\\to\\infty}\\dfrac{2x+1}{x^{2}+3}",
+     "line": "الدرجة تحت أكبر من فوق: x تربيع تحت، وx فوق. قبل ما نحسب، ده معناه إن المقام بيكبر أسرع."
+    },
+    {
+     "start": 6.92,
+     "dur": 7.44,
+     "katex": "\\dfrac{\\dfrac{2}{x}+\\dfrac{1}{x^{2}}}{1+\\dfrac{3}{x^{2}}}",
+     "line": "نقسم على x تربيع: (2/x + 1/x تربيع) على (1 + 3/x تربيع)."
+    },
+    {
+     "start": 14.36,
+     "dur": 4.72,
+     "katex": "=0",
+     "line": "كل الحدود اللي فيها x بتروح صفر، يفضل 0 على 1 = 0، (d)."
+    }
+   ]
+  },
+  {
+   "index": 39,
+   "topic": "Limits at infinity",
+   "question": "Evaluate: $\\lim_{x\\to\\infty}\\dfrac{5x^{3}-2x}{2x^{3}+x^{2}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{5}{2}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{2}{5}"
+    },
+    {
+     "key": "c",
+     "katex": "\\infty"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "$\\\\frac25$ inverts the ratio: the top coefficient goes on top.",
+   "figure": null,
+   "audio": "solutions/audio/problem-39.mp3",
+   "duration_sec": 18.56,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 5.48,
+     "katex": "\\lim_{x\\to\\infty}\\dfrac{5x^{3}-2x}{2x^{3}+x^{2}}",
+     "line": "الاتنين درجة تالتة، فالجواب نسبة المعاملين. نثبتها بالقسمة على x تكعيب."
+    },
+    {
+     "start": 5.48,
+     "dur": 8.2,
+     "katex": "\\dfrac{5-\\dfrac{2}{x^{2}}}{2+\\dfrac{1}{x}}",
+     "line": "نقسم على x تكعيب: (5 − 2/x تربيع) على (2 + 1/x)."
+    },
+    {
+     "start": 13.68,
+     "dur": 4.88,
+     "katex": "=\\dfrac{5}{2}",
+     "line": "الحدود اللي فيها x بتروح صفر: 5 على 2، (a)."
+    }
+   ]
+  },
+  {
+   "index": 40,
+   "topic": "Limits at infinity",
+   "question": "Evaluate: $\\lim_{x\\to\\infty}\\dfrac{4x^{2}+1}{2x+3}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "0"
+    },
+    {
+     "key": "b",
+     "katex": "2"
+    },
+    {
+     "key": "c",
+     "katex": "\\infty"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "2 is the ratio of the leading coefficients, but that rule needs equal degrees.",
+   "figure": null,
+   "audio": "solutions/audio/problem-40.mp3",
+   "duration_sec": 21.4,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.52,
+     "katex": "\\lim_{x\\to\\infty}\\dfrac{4x^{2}+1}{2x+3}",
+     "line": "الدرجة فوق أكبر: x تربيع فوق، وx تحت. المقام مش هيلحق البسط، فالناتج بيكبر."
+    },
+    {
+     "start": 7.52,
+     "dur": 7.08,
+     "katex": "\\dfrac{4x+\\dfrac{1}{x}}{2+\\dfrac{3}{x}}",
+     "line": "نقسم على x: (4x + 1/x) على (2 + 3/x)."
+    },
+    {
+     "start": 14.6,
+     "dur": 6.8,
+     "katex": "=+\\infty",
+     "line": "الـ 4x بتكبر بلا حدود، والمقام بيقرب من 2، يبقى plus infinity، (c)."
+    }
+   ]
+  },
+  {
+   "index": 41,
+   "topic": "Limits at infinity",
+   "question": "Evaluate: $\\lim_{x\\to -\\infty}\\dfrac{6x^{2}-x}{3x^{2}+2}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "b",
+     "katex": "-2"
+    },
+    {
+     "key": "c",
+     "katex": "0"
+    },
+    {
+     "key": "d",
+     "katex": "2"
+    }
+   ],
+   "correct": "d",
+   "trap": "$-2$ assumes the sign of $x$ carries into the answer; with even powers it does not.",
+   "figure": null,
+   "audio": "solutions/audio/problem-41.mp3",
+   "duration_sec": 17.4,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.12,
+     "katex": "\\lim_{x\\to -\\infty}\\dfrac{6x^{2}-x}{3x^{2}+2}",
+     "line": "الـ limit عند minus infinity. القاعدة نفسها، لأن x تربيع بيطلع موجب في الحالتين."
+    },
+    {
+     "start": 6.12,
+     "dur": 5.52,
+     "katex": "\\dfrac{6}{3}",
+     "line": "الدرجتين متساويتين، فالجواب نسبة المعاملين: 6 على 3."
+    },
+    {
+     "start": 11.64,
+     "dur": 5.76,
+     "katex": "=2",
+     "line": "يساوي 2، (d). الـ minus في الـ x مش بيأثر هنا لأن الأس زوجي."
+    }
+   ]
+  },
+  {
+   "index": 42,
+   "topic": "Limits at infinity",
+   "question": "Evaluate: $\\lim_{x\\to\\infty}\\left(\\sqrt{x^{2}+4x}-x\\right)$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\infty"
+    },
+    {
+     "key": "b",
+     "katex": "0"
+    },
+    {
+     "key": "c",
+     "katex": "2"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{does not exist}"
+    }
+   ],
+   "correct": "c",
+   "trap": "0 comes from treating infinity minus infinity as zero; it is indeterminate.",
+   "figure": null,
+   "audio": "solutions/audio/problem-42.mp3",
+   "duration_sec": 23.56,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 5.08,
+     "katex": "\\lim_{x\\to\\infty}\\left(\\sqrt{x^{2}+4x}-x\\right)\\to\\infty-\\infty",
+     "line": "الشكل infinity ناقص infinity. ده indeterminate، ومينفعش نقول صفر."
+    },
+    {
+     "start": 5.08,
+     "dur": 4.68,
+     "katex": "\\dfrac{\\left(x^{2}+4x\\right)-x^{2}}{\\sqrt{x^{2}+4x}+x}=\\dfrac{4x}{\\sqrt{x^{2}+4x}+x}",
+     "line": "الـ route: نضرب في الـ conjugate (root زائد x) فوق وتحت."
+    },
+    {
+     "start": 9.76,
+     "dur": 7.88,
+     "katex": "=\\dfrac{4}{\\sqrt{1+\\dfrac{4}{x}}+1}",
+     "line": "نقسم فوق وتحت على x: 4 على (root of 1 + 4/x زائد 1)."
+    },
+    {
+     "start": 17.64,
+     "dur": 5.92,
+     "katex": "=\\dfrac{4}{2}=2",
+     "line": "عند infinity، الـ 4/x بيروح صفر: 4 على 2 = 2، (c)."
+    }
+   ]
+  },
+  {
+   "index": 43,
+   "topic": "Continuity at a point",
+   "question": "If $f(x)=\\dfrac{x^{2}-4}{x-2}$ for $x\\neq 2$ and $f(2)=k$, then $f$ is continuous at $x=2$ when $k=$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "0"
+    },
+    {
+     "key": "b",
+     "katex": "2"
+    },
+    {
+     "key": "c",
+     "katex": "4"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "$k=2$ uses the $x$ value instead of the limit value.",
+   "figure": null,
+   "audio": "solutions/audio/problem-43.mp3",
+   "duration_sec": 23.2,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 9.92,
+     "katex": "f(2)=\\lim_{x\\to 2}f(x)",
+     "line": "الـ continuity عند نقطة ليها تلات شروط: الدالة معرّفة، والـ limit موجودة، والاتنين متساويين. هنا الدالة معرّفة، فبناقص شرط واحد."
+    },
+    {
+     "start": 9.92,
+     "dur": 7.2,
+     "katex": "\\lim_{x\\to 2}\\dfrac{(x-2)(x+2)}{x-2}=4",
+     "line": "نجيب الـ limit الأول: صفر على صفر، فنفك البسط (x − 2)(x + 2) ونشيل."
+    },
+    {
+     "start": 17.12,
+     "dur": 6.08,
+     "katex": "k=4",
+     "line": "عشان تبقى continuous، لازم k تساوي الـ limit: k = 4، (c)."
+    }
+   ]
+  },
+  {
+   "index": 44,
+   "topic": "Continuity at a point",
+   "question": "If $f(x)=\\begin{cases}x^{2}+a, & x<1\\\\ 3x, & x\\ge 1\\end{cases}$ is continuous at $x=1$, then $a=$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "2"
+    },
+    {
+     "key": "b",
+     "katex": "1"
+    },
+    {
+     "key": "c",
+     "katex": "3"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "Setting the two expressions equal for every $x$ instead of only at the join.",
+   "figure": null,
+   "audio": "solutions/audio/problem-44.mp3",
+   "duration_sec": 26.96,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 5.88,
+     "katex": "\\text{left limit}=\\text{right value at }x=1",
+     "line": "piecewise ومطلوب continuous. الـ route: نحسب الناحيتين عند نقطة التغيير ونساويهم."
+    },
+    {
+     "start": 5.88,
+     "dur": 6.16,
+     "katex": "\\lim_{x\\to 1^{-}}f(x)=1+a",
+     "line": "من الشمال: x تربيع زائد a، عند 1 بيدي 1 + a."
+    },
+    {
+     "start": 12.04,
+     "dur": 5.6,
+     "katex": "f(1)=3",
+     "line": "من اليمين: 3x عند 1 بيدي 3، وهي كمان قيمة الدالة."
+    },
+    {
+     "start": 17.64,
+     "dur": 9.32,
+     "katex": "a=2",
+     "line": "نساوي: 1 + a = 3، يعني a = 2، (a). ده حل معادلة خطية عادية في a."
+    }
+   ]
+  },
+  {
+   "index": 45,
+   "topic": "Continuity at a point",
+   "question": "If $f(x)=\\dfrac{x^{2}-9}{x-3}$ for $x\\neq 3$ and $f(3)=k$, then $f$ is continuous at $3$ when $k=$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "0"
+    },
+    {
+     "key": "b",
+     "katex": "3"
+    },
+    {
+     "key": "c",
+     "katex": "6"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "$k=3$ is the $x$ value; the constant has to be the limit.",
+   "figure": null,
+   "audio": "solutions/audio/problem-45.mp3",
+   "duration_sec": 24.76,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.4,
+     "katex": "f(3)=\\lim_{x\\to 3}\\dfrac{x^{2}-9}{x-3}",
+     "line": "نفس فكرة Q43: فيه نقطة ناقصة، والمطلوب نكمّلها بالقيمة الصح."
+    },
+    {
+     "start": 6.4,
+     "dur": 10.6,
+     "katex": "=6",
+     "line": "الـ limit: (x − 3)(x + 3)/(x − 3) = x + 3، وعند 3 بيدي 6."
+    },
+    {
+     "start": 17.0,
+     "dur": 7.76,
+     "katex": "k=6",
+     "line": "يبقى k = 6، (c). النقطة دي اسمها removable discontinuity، لأن الغلط نقطة واحدة."
+    }
+   ]
+  },
+  {
+   "index": 46,
+   "topic": "Continuity at a point",
+   "question": "If $f(x)=\\begin{cases}ax+1, & x<2\\\\ x^{2}-3, & x\\ge 2\\end{cases}$ is continuous at $x=2$, then $a=$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "2"
+    },
+    {
+     "key": "b",
+     "katex": "1"
+    },
+    {
+     "key": "c",
+     "katex": "0"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "$a=1$ comes from solving $2a+1=1+... $ wrongly; do the subtraction before dividing.",
+   "figure": null,
+   "audio": "solutions/audio/problem-46.mp3",
+   "duration_sec": 22.48,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.52,
+     "katex": "\\lim_{x\\to 2^{-}}f(x)=f(2)",
+     "line": "piecewise تاني، بس المطلوب a. نفس الخطوتين: الناحيتين عند 2، وبعدين نساوي."
+    },
+    {
+     "start": 6.52,
+     "dur": 2.8,
+     "katex": "2a+1",
+     "line": "من الشمال: 2a + 1."
+    },
+    {
+     "start": 9.32,
+     "dur": 4.84,
+     "katex": "f(2)=1",
+     "line": "من اليمين: 4 ناقص 3 = 1."
+    },
+    {
+     "start": 14.16,
+     "dur": 8.32,
+     "katex": "a=0",
+     "line": "نساوي: 2a + 1 = 1، يعني 2a = 0، يعني a = 0، (c)."
+    }
+   ]
+  },
+  {
+   "index": 47,
+   "topic": "Continuity at a point",
+   "question": "Which of the following functions is continuous on $\\mathbb{R}$?",
+   "options": [
+    {
+     "key": "a",
+     "katex": "f(x)=x^{2}+1"
+    },
+    {
+     "key": "b",
+     "katex": "f(x)=\\dfrac{1}{x}"
+    },
+    {
+     "key": "c",
+     "katex": "f(x)=\\sqrt{x}"
+    },
+    {
+     "key": "d",
+     "katex": "f(x)=\\dfrac{x+1}{x-2}"
+    }
+   ],
+   "correct": "a",
+   "trap": "$\\\\sqrt{x}$ looks harmless but it is not defined for negative $x$, so it fails on $\\\\mathbb{R}$.",
+   "figure": null,
+   "audio": "solutions/audio/problem-47.mp3",
+   "duration_sec": 22.28,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.76,
+     "katex": "\\text{continuous on }\\mathbb{R}",
+     "line": "السؤال عن كل الأعداد الحقيقية، مش عن نقطة. فندور على الدالة اللي مفيش فيها أي نقطة مشكلة."
+    },
+    {
+     "start": 6.76,
+     "dur": 6.2,
+     "katex": "x^{2}+1\\ \\text{: continuous}",
+     "line": "x تربيع زائد 1: polynomial، وكل polynomial متصلة في كل مكان."
+    },
+    {
+     "start": 12.96,
+     "dur": 8.28,
+     "katex": "\\dfrac{1}{x}\\ (x=0),\\quad \\sqrt{x}\\ (x<0),\\quad \\dfrac{x+1}{x-2}\\ (x=2)",
+     "line": "1/x مش معرّفة عند صفر، وroot of x مش معرّفة للأعداد السالبة، والكسر الأخير مش معرّف عند 2."
+    },
+    {
+     "start": 21.24,
+     "dur": 1.04,
+     "katex": "f(x)=x^{2}+1",
+     "line": "يبقى (a)."
+    }
+   ]
+  },
+  {
+   "index": 48,
+   "topic": "Continuity at a point",
+   "question": "If $f(x)=\\begin{cases}x+2, & x\\le 1\\\\ kx, & x>1\\end{cases}$ is continuous at $x=1$, then $k=$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "2"
+    },
+    {
+     "key": "b",
+     "katex": "1"
+    },
+    {
+     "key": "c",
+     "katex": "3"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "The direction of the inequality does not change the method: match the two pieces at the point.",
+   "figure": null,
+   "audio": "solutions/audio/problem-48.mp3",
+   "duration_sec": 21.0,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 8.08,
+     "katex": "f(1)=\\lim_{x\\to 1^{+}}f(x)",
+     "line": "لاحظ إن الشرط هنا معكوس عن Q44: الجزء الأول بيشمل النقطة، والتاني لأ. مفيش فرق في الطريقة."
+    },
+    {
+     "start": 8.08,
+     "dur": 5.24,
+     "katex": "f(1)=3",
+     "line": "قيمة الدالة عند 1 من الجزء الأول: 1 + 2 = 3."
+    },
+    {
+     "start": 13.32,
+     "dur": 4.08,
+     "katex": "k",
+     "line": "الـ limit من اليمين: kx عند 1 = k."
+    },
+    {
+     "start": 17.4,
+     "dur": 3.6,
+     "katex": "k=3",
+     "line": "نساوي: k = 3، (c)."
+    }
+   ]
+  },
+  {
+   "index": 49,
+   "topic": "Trigonometric limits",
+   "question": "Evaluate: $\\lim_{x\\to 0}\\dfrac{\\sin 3x}{x}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "3"
+    },
+    {
+     "key": "b",
+     "katex": "1"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{1}{3}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{does not exist}"
+    }
+   ],
+   "correct": "a",
+   "trap": "$\\\\frac13$ divides instead of multiplying: the missing factor on the bottom is 3, so it appears on top.",
+   "figure": null,
+   "audio": "solutions/audio/problem-49.mp3",
+   "duration_sec": 21.68,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 8.24,
+     "katex": "\\lim_{u\\to 0}\\dfrac{\\sin u}{u}=1",
+     "line": "الـ rule الأساسية في الـ trigonometric limits: sin(u)/u بتروح 1 لما u تروح صفر. لازم اللي جوه الـ sin يساوي المقام."
+    },
+    {
+     "start": 8.24,
+     "dur": 7.92,
+     "katex": "\\dfrac{\\sin 3x}{x}\\cdot\\dfrac{3}{3}=\\dfrac{3\\sin 3x}{3x}",
+     "line": "هنا جوه الـ sin فيه 3x، والمقام x. فنضرب فوق وتحت في 3 عشان يبقى في المقام 3x."
+    },
+    {
+     "start": 16.16,
+     "dur": 5.52,
+     "katex": "=3\\cdot 1=3",
+     "line": "الـ sin(3x) على 3x بيروح 1، يفضل الـ 3 اللي بره، (a)."
+    }
+   ]
+  },
+  {
+   "index": 50,
+   "topic": "Trigonometric limits",
+   "question": "Evaluate: $\\lim_{x\\to 0}\\dfrac{\\sin 5x}{2x}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "5"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{2}{5}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{5}{2}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "$\\\\frac25$ flips the ratio: the 5 comes from the inside, the 2 stays on the bottom.",
+   "figure": null,
+   "audio": "solutions/audio/problem-50.mp3",
+   "duration_sec": 18.6,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.88,
+     "katex": "\\lim_{x\\to 0}\\dfrac{\\sin 5x}{2x}",
+     "line": "نفس الـ rule، بس المقام فيه 2 كمان. نفصل الجزء اللي محتاجينه: sin(5x) على 5x."
+    },
+    {
+     "start": 7.88,
+     "dur": 4.52,
+     "katex": "=\\dfrac{5}{2}\\cdot\\dfrac{\\sin 5x}{5x}",
+     "line": "نكتبها 5 على 2 في sin(5x) على 5x."
+    },
+    {
+     "start": 12.4,
+     "dur": 6.2,
+     "katex": "=\\dfrac{5}{2}",
+     "line": "الـ sin(5x) على 5x بيروح 1، يفضل 5/2، (c)."
+    }
+   ]
+  }
+ ]
+}
